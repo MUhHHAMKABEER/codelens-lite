@@ -1,0 +1,18 @@
+gantt
+  title Timing: module activity during one "analyze" run (relative time)
+  dateFormat X
+  axisFormat %M:%S
+  section cli
+  parse args, load config        :0, 2
+  coordinate run                 :2, 100
+  section git_ops
+  clone / pull repository        :2, 40
+  section parser
+  read + ast.parse each file     :40, 62
+  section analyzer
+  metrics (visitor)              :62, 68
+  smell rules (strategies)       :68, 80
+  section uml
+  class + package diagrams       :80, 88
+  section report
+  write HTML, text, JSON         :88, 100

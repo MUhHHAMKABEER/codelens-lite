@@ -1,0 +1,32 @@
+CodeLens Lite report: codelens-lite
+==================================================
+Modules           31
+Loc               2211
+Classes           35
+Methods           175
+Avg Complexity    3.19
+Max Complexity    16
+Skipped Files     0
+
+Smells found: 11
+  High Coupling   1
+  Long Method     10
+
+Top 10 smells:
+  [Long Method] codelens/analyzer/rules.py:49 LongMethodRule.check - 31 lines (limit 30)
+  [Long Method] codelens/analyzer/rules.py:154 DuplicateCodeRule.check - complexity 11 (limit 10)
+  [Long Method] codelens/cli/main.py:108 build_parser - 57 lines (limit 30)
+  [Long Method] codelens/parser/python_parser.py:98 PythonParser._class - complexity 13 (limit 10)
+  [Long Method] codelens/parser/python_parser.py:138 PythonParser._imports - complexity 16 (limit 10)
+  [Long Method] codelens/refactor/extract_method.py:74 ExtractMethodCommand._block - complexity 13 (limit 10)
+  [Long Method] codelens/refactor/extract_method.py:105 ExtractMethodCommand._apply - 45 lines (limit 30)
+  [Long Method] codelens/refactor/extract_method.py:26 _find_function - complexity 11 (limit 10)
+  [Long Method] codelens/report/summary.py:73 html_report - 51 lines (limit 30)
+  [Long Method] tests/test_parser.py:39 test_classes_methods_and_inheritance - complexity 12 (limit 10)
+
+Most complex methods:
+   16  codelens.parser.python_parser.PythonParser._imports (line 138)
+   13  codelens.parser.python_parser.PythonParser._class (line 98)
+   13  codelens.refactor.extract_method.ExtractMethodCommand._block (line 74)
+   13  codelens.report.summary.html_report (line 73)
+   12  tests.test_parser.test_classes_methods_and_inheritance (line 39)

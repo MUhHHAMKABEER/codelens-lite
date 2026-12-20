@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>CodeLens Lite - codelens-lite</title>
+<style>
+body{font-family:system-ui,Segoe UI,sans-serif;margin:2rem auto;max-width:1100px;
+color:#1d1d1f;padding:0 1rem}
+h1{margin-bottom:.2rem}.sub{color:#666;margin-top:0}
+.cards{display:flex;gap:1rem;flex-wrap:wrap}
+.card{border:1px solid #ddd;border-radius:8px;padding:.8rem 1.2rem;min-width:120px}
+.card b{display:block;font-size:1.6rem}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.9rem}
+th,td{border-bottom:1px solid #e5e5e5;padding:.4rem .6rem;text-align:left}
+th{background:#f5f5f7}
+.mermaid{border:1px solid #ddd;border-radius:8px;padding:1rem;overflow:auto}
+</style></head><body>
+<h1>CodeLens Lite report</h1><p class="sub">codelens-lite</p>
+<div class="cards"><div class="card"><b>31</b>modules</div><div class="card"><b>2211</b>loc</div><div class="card"><b>35</b>classes</div><div class="card"><b>175</b>methods</div><div class="card"><b>3.19</b>avg complexity</div><div class="card"><b>16</b>max complexity</div><div class="card"><b>11</b>smells</div></div>
+<h2>Code smells (11)</h2>
+<table><thead><tr><th>Smell</th><th>Location</th><th>Details</th></tr></thead><tbody><tr><td>Long Method</td><td>codelens/analyzer/rules.py:49 LongMethodRule.check</td><td>31 lines (limit 30)</td></tr><tr><td>Long Method</td><td>codelens/analyzer/rules.py:154 DuplicateCodeRule.check</td><td>complexity 11 (limit 10)</td></tr><tr><td>Long Method</td><td>codelens/cli/main.py:108 build_parser</td><td>57 lines (limit 30)</td></tr><tr><td>Long Method</td><td>codelens/parser/python_parser.py:98 PythonParser._class</td><td>complexity 13 (limit 10)</td></tr><tr><td>Long Method</td><td>codelens/parser/python_parser.py:138 PythonParser._imports</td><td>complexity 16 (limit 10)</td></tr><tr><td>Long Method</td><td>codelens/refactor/extract_method.py:74 ExtractMethodCommand._block</td><td>complexity 13 (limit 10)</td></tr><tr><td>Long Method</td><td>codelens/refactor/extract_method.py:105 ExtractMethodCommand._apply</td><td>45 lines (limit 30)</td></tr><tr><td>Long Method</td><td>codelens/refactor/extract_method.py:26 _find_function</td><td>complexity 11 (limit 10)</td></tr><tr><td>Long Method</td><td>codelens/report/summary.py:73 html_report</td><td>51 lines (limit 30)</td></tr><tr><td>Long Method</td><td>tests/test_parser.py:39 test_classes_methods_and_inheritance</td><td>complexity 12 (limit 10)</td></tr><tr><td>High Coupling</td><td>codelens/cli/main.py</td><td>imports 15 modules (limit 8)</td></tr></tbody></table>
+<h2>Module metrics</h2>
+<table><thead><tr><th>Module</th><th>LOC</th><th>Classes</th><th>Methods</th><th>Coupling</th><th>Avg CC</th><th>Max CC</th></tr></thead><tbody><tr><td>codelens</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.0</td><td>0</td></tr><tr><td>codelens.__main__</td><td>7</td><td>0</td><td>0</td><td>2</td><td>0.0</td><td>0</td></tr><tr><td>codelens.analyzer</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.0</td><td>0</td></tr><tr><td>codelens.analyzer.metrics</td><td>123</td><td>3</td><td>14</td><td>2</td><td>1.57</td><td>3</td></tr><tr><td>codelens.analyzer.rules</td><td>195</td><td>6</td><td>9</td><td>4</td><td>4.22</td><td>11</td></tr><tr><td>codelens.analyzer.smell_detector</td><td>54</td><td>1</td><td>4</td><td>4</td><td>4.25</td><td>10</td></tr><tr><td>codelens.cli</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.0</td><td>0</td></tr><tr><td>codelens.cli.main</td><td>182</td><td>0</td><td>12</td><td>15</td><td>1.58</td><td>3</td></tr><tr><td>codelens.git_ops</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.0</td><td>0</td></tr><tr><td>codelens.git_ops.repo_manager</td><td>93</td><td>2</td><td>8</td><td>5</td><td>2.88</td><td>9</td></tr><tr><td>codelens.parser</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.0</td><td>0</td></tr><tr><td>codelens.parser.base</td><td>66</td><td>1</td><td>4</td><td>4</td><td>2.5</td><td>4</td></tr><tr><td>codelens.parser.models</td><td>134</td><td>5</td><td>17</td><td>1</td><td>1.41</td><td>3</td></tr><tr><td>codelens.parser.parser_factory</td><td>34</td><td>2</td><td>3</td><td>1</td><td>1.33</td><td>2</td></tr><tr><td>codelens.parser.python_parser</td><td>155</td><td>1</td><td>8</td><td>4</td><td>7.5</td><td>16</td></tr><tr><td>codelens.refactor</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.0</td><td>0</td></tr><tr><td>codelens.refactor.command</td><td>101</td><td>4</td><td>14</td><td>3</td><td>1.43</td><td>3</td></tr><tr><td>codelens.refactor.extract_method</td><td>149</td><td>1</td><td>7</td><td>4</td><td>7.71</td><td>13</td></tr><tr><td>codelens.refactor.refactorer</td><td>44</td><td>1</td><td>5</td><td>4</td><td>1.2</td><td>2</td></tr><tr><td>codelens.refactor.rename</td><td>66</td><td>1</td><td>5</td><td>7</td><td>4.4</td><td>7</td></tr><tr><td>codelens.report</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.0</td><td>0</td></tr><tr><td>codelens.report.summary</td><td>143</td><td>1</td><td>6</td><td>4</td><td>5.0</td><td>13</td></tr><tr><td>codelens.uml</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.0</td><td>0</td></tr><tr><td>codelens.uml.diagram_generator</td><td>102</td><td>3</td><td>10</td><td>2</td><td>3.3</td><td>10</td></tr><tr><td>codelens.uml.plantuml_writer</td><td>78</td><td>2</td><td>6</td><td>1</td><td>4.17</td><td>7</td></tr><tr><td>tests</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.0</td><td>0</td></tr><tr><td>tests.conftest</td><td>76</td><td>0</td><td>2</td><td>3</td><td>1.0</td><td>1</td></tr><tr><td>tests.test_analyzer</td><td>84</td><td>0</td><td>9</td><td>5</td><td>3.89</td><td>10</td></tr><tr><td>tests.test_git_uml_report_cli</td><td>138</td><td>1</td><td>13</td><td>7</td><td>3.31</td><td>9</td></tr><tr><td>tests.test_parser</td><td>92</td><td>0</td><td>11</td><td>5</td><td>3.82</td><td>12</td></tr><tr><td>tests.test_refactor</td><td>95</td><td>0</td><td>8</td><td>5</td><td>3.62</td><td>6</td></tr></tbody></table>
+<h2>Most complex methods</h2>
+<table><thead><tr><th>Module</th><th>Method</th><th>Line</th><th>LOC</th><th>Complexity</th></tr></thead><tbody><tr><td>codelens.parser.python_parser</td><td>PythonParser._imports</td><td>138</td><td>18</td><td>16</td></tr><tr><td>codelens.parser.python_parser</td><td>PythonParser._class</td><td>98</td><td>20</td><td>13</td></tr><tr><td>codelens.refactor.extract_method</td><td>ExtractMethodCommand._block</td><td>74</td><td>23</td><td>13</td></tr><tr><td>codelens.report.summary</td><td>html_report</td><td>73</td><td>51</td><td>13</td></tr><tr><td>tests.test_parser</td><td>test_classes_methods_and_inheritance</td><td>39</td><td>9</td><td>12</td></tr><tr><td>codelens.analyzer.rules</td><td>DuplicateCodeRule.check</td><td>154</td><td>18</td><td>11</td></tr><tr><td>codelens.refactor.extract_method</td><td>_find_function</td><td>26</td><td>18</td><td>11</td></tr><tr><td>codelens.analyzer.smell_detector</td><td>load_config</td><td>17</td><td>19</td><td>10</td></tr><tr><td>codelens.refactor.extract_method</td><td>ExtractMethodCommand._apply</td><td>105</td><td>45</td><td>10</td></tr><tr><td>codelens.refactor.extract_method</td><td>_data_flow</td><td>46</td><td>10</td><td>10</td></tr><tr><td>codelens.uml.diagram_generator</td><td>ClassDiagramBuilder.leave_project</td><td>45</td><td>8</td><td>10</td></tr><tr><td>tests.test_analyzer</td><td>test_metrics_summary</td><td>17</td><td>11</td><td>10</td></tr><tr><td>codelens.git_ops.repo_manager</td><td>RepoManager.explain</td><td>35</td><td>13</td><td>9</td></tr><tr><td>tests.test_git_uml_report_cli</td><td>test_diagrams</td><td>91</td><td>10</td><td>9</td></tr><tr><td>codelens.parser.python_parser</td><td>PythonParser._collect_self_attributes</td><td>120</td><td>16</td><td>8</td></tr><tr><td>codelens.analyzer.rules</td><td>LongMethodRule.check</td><td>49</td><td>31</td><td>7</td></tr><tr><td>codelens.parser.python_parser</td><td>_annotation_name</td><td>51</td><td>13</td><td>7</td></tr><tr><td>codelens.refactor.rename</td><td>RenameCommand._apply</td><td>51</td><td>16</td><td>7</td></tr><tr><td>codelens.uml.plantuml_writer</td><td>PlantUMLWriter.class_diagram</td><td>22</td><td>13</td><td>7</td></tr><tr><td>codelens.uml.plantuml_writer</td><td>MermaidWriter.class_diagram</td><td>55</td><td>13</td><td>7</td></tr><tr><td>tests.test_parser</td><td>test_complexity_counts_decisions</td><td>54</td><td>6</td><td>7</td></tr><tr><td>codelens.analyzer.rules</td><td>DuplicateCodeRule._merge_runs</td><td>173</td><td>20</td><td>6</td></tr><tr><td>codelens.parser.python_parser</td><td>cyclomatic_complexity</td><td>22</td><td>19</td><td>6</td></tr><tr><td>codelens.report.summary</td><td>text_summary</td><td>26</td><td>22</td><td>6</td></tr><tr><td>codelens.uml.diagram_generator</td><td>module_dependencies</td><td>67</td><td>10</td><td>6</td></tr></tbody></table>
+<h2>Diagrams</h2><h3>Class Diagram</h3><pre class="mermaid">classDiagram
+  class ModuleMetrics {
+    &lt;&lt;codelens.analyzer.metrics&gt;&gt;
+    -module
+    -loc
+    -classes
+    -methods
+    -coupling
+    -max_complexity
+    -total_complexity
+    +avg_complexity()
+  }
+  class ProjectMetrics {
+    &lt;&lt;codelens.analyzer.metrics&gt;&gt;
+    -modules
+    -methods
+    +total_loc()
+    +total_classes()
+    +total_methods()
+    +avg_complexity()
+    +max_complexity()
+    +summary()
+    +to_dict()
+  }
+  class MetricsCollector {
+    &lt;&lt;codelens.analyzer.metrics&gt;&gt;
+    -result
+    -_module
+    -_class
+    +__init__()
+    +visit_module(module)
+    +visit_class()
+    +leave_class()
+    +visit_method(method)
+  }
+  class Smell {
+    &lt;&lt;codelens.analyzer.rules&gt;&gt;
+    -kind
+    -location
+    -message
+    -value
+    -threshold
+    +to_dict()
+  }
+  class SmellRule {
+    &lt;&lt;codelens.analyzer.rules&gt;&gt;
+    -name
+    -config_key
+    +check(project, config)
+    +settings(config)
+  }
+  class LongMethodRule {
+    &lt;&lt;codelens.analyzer.rules&gt;&gt;
+    -name
+    -config_key
+    +check(project, config)
+  }
+  class GodClassRule {
+    &lt;&lt;codelens.analyzer.rules&gt;&gt;
+    -name
+    -config_key
+    +check(project, config)
+  }
+  class HighCouplingRule {
+    &lt;&lt;codelens.analyzer.rules&gt;&gt;
+    -name
+    -config_key
+    +check(project, config)
+  }
+  class DuplicateCodeRule {
+    &lt;&lt;codelens.analyzer.rules&gt;&gt;
+    -name
+    -config_key
+    +check(project, config)
+    -_merge_runs(pairs, size)
+  }
+  class SmellDetector {
+    &lt;&lt;codelens.analyzer.smell_detector&gt;&gt;
+    -rules
+    -config
+    +__init__(rules, config)
+    +add_rule(rule)
+    +detect(project)
+  }
+  class RepoError {
+    &lt;&lt;codelens.git_ops.repo_manager&gt;&gt;
+  }
+  class RepoManager {
+    &lt;&lt;codelens.git_ops.repo_manager&gt;&gt;
+    -workspace
+    -_runner
+    +__init__(workspace, runner)
+    +is_valid_url(url)
+    +repo_name(url)
+    +explain(stderr)
+    -_run(args, cwd)
+    +clone(url)
+    +pull(path)
+    +list_branches(path)
+  }
+  class CodeParser {
+    &lt;&lt;codelens.parser.base&gt;&gt;
+    -extensions
+    -excluded_dirs
+    +__init__(excluded_dirs)
+    +parse_file(path, root)
+    +find_files(root)
+    +parse_project(root)
+  }
+  class MethodInfo {
+    &lt;&lt;codelens.parser.models&gt;&gt;
+    -name
+    -start_line
+    -end_line
+    -complexity
+    -params
+    +loc()
+    +is_private()
+    +accept(visitor)
+  }
+  class ClassInfo {
+    &lt;&lt;codelens.parser.models&gt;&gt;
+    -name
+    -start_line
+    -end_line
+    -bases
+    -methods
+    -attributes
+    -associations
+    +loc()
+    +accept(visitor)
+  }
+  class ModuleInfo {
+    &lt;&lt;codelens.parser.models&gt;&gt;
+    -name
+    -path
+    -classes
+    -functions
+    -imports
+    -source
+    +loc()
+    +package()
+    +accept(visitor)
+  }
+  class ProjectModel {
+    &lt;&lt;codelens.parser.models&gt;&gt;
+    -root
+    -modules
+    -skipped_files
+    +all_classes()
+    +accept(visitor)
+  }
+  class ModelVisitor {
+    &lt;&lt;codelens.parser.models&gt;&gt;
+    +visit_project(project)
+    +leave_project(project)
+    +visit_module(module)
+    +leave_module(module)
+    +visit_class()
+    +leave_class()
+    +visit_method(method)
+  }
+  class UnsupportedLanguageError {
+    &lt;&lt;codelens.parser.parser_factory&gt;&gt;
+  }
+  class ParserFactory {
+    &lt;&lt;codelens.parser.parser_factory&gt;&gt;
+    -_parsers
+    +register(language, parser_class)
+    +languages()
+    +create(language)
+  }
+  class PythonParser {
+    &lt;&lt;codelens.parser.python_parser&gt;&gt;
+    -extensions
+    +parse_file(path, root)
+    -_method(node)
+    -_class(node)
+    -_collect_self_attributes(function_node, attributes, associations)
+    -_imports(tree, name, path)
+  }
+  class RefactorError {
+    &lt;&lt;codelens.refactor.command&gt;&gt;
+  }
+  class RefactorCommand {
+    &lt;&lt;codelens.refactor.command&gt;&gt;
+    -kind
+    -snapshots
+    -description
+    +__init__()
+    -_apply()
+    +execute()
+    -_write(path, new_text)
+    +undo()
+    +to_record()
+    +from_record(record)
+  }
+  class _RestoredCommand {
+    &lt;&lt;codelens.refactor.command&gt;&gt;
+    -_apply()
+  }
+  class CommandHistory {
+    &lt;&lt;codelens.refactor.command&gt;&gt;
+    -file
+    +__init__(root)
+    -_load()
+    -_save(records)
+    +push(command)
+    +undo_last()
+    +__len__()
+  }
+  class ExtractMethodCommand {
+    &lt;&lt;codelens.refactor.extract_method&gt;&gt;
+    -kind
+    -description
+    +__init__(file, function, start, end, new_name)
+    -_block(func)
+    -_first_line(lines, block_start)
+    -_apply()
+  }
+  class Refactorer {
+    &lt;&lt;codelens.refactor.refactorer&gt;&gt;
+    -root
+    -config
+    -history
+    +__init__(root, config)
+    +apply(command)
+    +undo()
+  }
+  class RenameCommand {
+    &lt;&lt;codelens.refactor.rename&gt;&gt;
+    -kind
+    -only_file
+    -description
+    +__init__(root, old, new, only_file)
+    -_files()
+    -_apply()
+  }
+  class AnalysisResult {
+    &lt;&lt;codelens.report.summary&gt;&gt;
+    -name
+    -project
+    -metrics
+    -smells
+    -diagrams
+    +__init__(name, project, metrics, smells, diagrams)
+    +smell_counts()
+  }
+  class ClassBox {
+    &lt;&lt;codelens.uml.diagram_generator&gt;&gt;
+    -name
+    -module
+    -attributes
+    -methods
+    -bases
+    -associations
+  }
+  class ClassDiagramBuilder {
+    &lt;&lt;codelens.uml.diagram_generator&gt;&gt;
+    -boxes
+    -_module
+    +__init__()
+    +visit_module(module)
+    +visit_class()
+    +leave_project(project)
+  }
+  class DiagramGenerator {
+    &lt;&lt;codelens.uml.diagram_generator&gt;&gt;
+    -project
+    -classes
+    -dependencies
+    +__init__(project)
+    +packages()
+    +class_diagram(writer)
+    +package_diagram(writer)
+  }
+  class PlantUMLWriter {
+    &lt;&lt;codelens.uml.plantuml_writer&gt;&gt;
+    -extension
+    +class_diagram(classes)
+    +package_diagram(packages, dependencies)
+  }
+  class MermaidWriter {
+    &lt;&lt;codelens.uml.plantuml_writer&gt;&gt;
+    -extension
+    +class_diagram(classes)
+    +package_diagram(packages, dependencies)
+  }
+  class FakeGit {
+    &lt;&lt;tests.test_git_uml_report_cli&gt;&gt;
+    -calls
+    -result
+    +__init__(returncode, stdout, stderr)
+    +__call__(args)
+  }
+  ModelVisitor &lt;|-- MetricsCollector
+  MetricsCollector --&gt; ModuleMetrics
+  MetricsCollector --&gt; ProjectMetrics
+  SmellRule &lt;|-- LongMethodRule
+  SmellRule &lt;|-- GodClassRule
+  SmellRule &lt;|-- HighCouplingRule
+  SmellRule &lt;|-- DuplicateCodeRule
+  CodeParser &lt;|-- PythonParser
+  RefactorCommand &lt;|-- _RestoredCommand
+  RefactorCommand &lt;|-- ExtractMethodCommand
+  Refactorer --&gt; CommandHistory
+  RefactorCommand &lt;|-- RenameCommand
+  ModelVisitor &lt;|-- ClassDiagramBuilder
+</pre><h3>Package Diagram</h3><pre class="mermaid">flowchart LR
+  subgraph pkg__root_[&quot;(root)&quot;]
+    codelens[&quot;codelens&quot;]
+    tests[&quot;tests&quot;]
+  end
+  subgraph pkg_codelens[&quot;codelens&quot;]
+    codelens___main__[&quot;__main__&quot;]
+    codelens_analyzer[&quot;analyzer&quot;]
+    codelens_cli[&quot;cli&quot;]
+    codelens_git_ops[&quot;git_ops&quot;]
+    codelens_parser[&quot;parser&quot;]
+    codelens_refactor[&quot;refactor&quot;]
+    codelens_report[&quot;report&quot;]
+    codelens_uml[&quot;uml&quot;]
+  end
+  subgraph pkg_codelens_analyzer[&quot;codelens.analyzer&quot;]
+    codelens_analyzer_metrics[&quot;metrics&quot;]
+    codelens_analyzer_rules[&quot;rules&quot;]
+    codelens_analyzer_smell_detector[&quot;smell_detector&quot;]
+  end
+  subgraph pkg_codelens_cli[&quot;codelens.cli&quot;]
+    codelens_cli_main[&quot;main&quot;]
+  end
+  subgraph pkg_codelens_git_ops[&quot;codelens.git_ops&quot;]
+    codelens_git_ops_repo_manager[&quot;repo_manager&quot;]
+  end
+  subgraph pkg_codelens_parser[&quot;codelens.parser&quot;]
+    codelens_parser_base[&quot;base&quot;]
+    codelens_parser_models[&quot;models&quot;]
+    codelens_parser_parser_factory[&quot;parser_factory&quot;]
+    codelens_parser_python_parser[&quot;python_parser&quot;]
+  end
+  subgraph pkg_codelens_refactor[&quot;codelens.refactor&quot;]
+    codelens_refactor_command[&quot;command&quot;]
+    codelens_refactor_extract_method[&quot;extract_method&quot;]
+    codelens_refactor_refactorer[&quot;refactorer&quot;]
+    codelens_refactor_rename[&quot;rename&quot;]
+  end
+  subgraph pkg_codelens_report[&quot;codelens.report&quot;]
+    codelens_report_summary[&quot;summary&quot;]
+  end
+  subgraph pkg_codelens_uml[&quot;codelens.uml&quot;]
+    codelens_uml_diagram_generator[&quot;diagram_generator&quot;]
+    codelens_uml_plantuml_writer[&quot;plantuml_writer&quot;]
+  end
+  subgraph pkg_tests[&quot;tests&quot;]
+    tests_conftest[&quot;conftest&quot;]
+    tests_test_analyzer[&quot;test_analyzer&quot;]
+    tests_test_git_uml_report_cli[&quot;test_git_uml_report_cli&quot;]
+    tests_test_parser[&quot;test_parser&quot;]
+    tests_test_refactor[&quot;test_refactor&quot;]
+  end
+  codelens___main__ --&gt; codelens_cli_main
+  codelens_analyzer_metrics --&gt; codelens_parser_models
+  codelens_analyzer_smell_detector --&gt; codelens_analyzer_rules
+  codelens_cli_main --&gt; codelens_analyzer_metrics
+  codelens_cli_main --&gt; codelens_analyzer_smell_detector
+  codelens_cli_main --&gt; codelens_git_ops_repo_manager
+  codelens_cli_main --&gt; codelens_parser_parser_factory
+  codelens_cli_main --&gt; codelens_refactor_command
+  codelens_cli_main --&gt; codelens_refactor_extract_method
+  codelens_cli_main --&gt; codelens_refactor_refactorer
+  codelens_cli_main --&gt; codelens_refactor_rename
+  codelens_cli_main --&gt; codelens_report_summary
+  codelens_cli_main --&gt; codelens_uml_diagram_generator
+  codelens_cli_main --&gt; codelens_uml_plantuml_writer
+  codelens_parser_base --&gt; codelens_parser_models
+  codelens_parser_parser_factory --&gt; codelens_parser_python_parser
+  codelens_parser_python_parser --&gt; codelens_parser_base
+  codelens_parser_python_parser --&gt; codelens_parser_models
+  codelens_refactor_extract_method --&gt; codelens_refactor_command
+  codelens_refactor_refactorer --&gt; codelens_analyzer_metrics
+  codelens_refactor_refactorer --&gt; codelens_analyzer_smell_detector
+  codelens_refactor_refactorer --&gt; codelens_parser_parser_factory
+  codelens_refactor_refactorer --&gt; codelens_refactor_command
+  codelens_refactor_rename --&gt; codelens_parser_base
+  codelens_refactor_rename --&gt; codelens_refactor_command
+  codelens_uml_diagram_generator --&gt; codelens_parser_models
+  tests_conftest --&gt; codelens_parser_parser_factory
+  tests_test_analyzer --&gt; codelens_analyzer_metrics
+  tests_test_analyzer --&gt; codelens_analyzer_rules
+  tests_test_analyzer --&gt; codelens_analyzer_smell_detector
+  tests_test_analyzer --&gt; codelens_parser_parser_factory
+  tests_test_git_uml_report_cli --&gt; codelens_cli_main
+  tests_test_git_uml_report_cli --&gt; codelens_git_ops_repo_manager
+  tests_test_git_uml_report_cli --&gt; codelens_uml_diagram_generator
+  tests_test_git_uml_report_cli --&gt; codelens_uml_plantuml_writer
+  tests_test_parser --&gt; codelens_parser_models
+  tests_test_parser --&gt; codelens_parser_parser_factory
+  tests_test_parser --&gt; codelens_parser_python_parser
+  tests_test_refactor --&gt; codelens_refactor_command
+  tests_test_refactor --&gt; codelens_refactor_extract_method
+  tests_test_refactor --&gt; codelens_refactor_refactorer
+  tests_test_refactor --&gt; codelens_refactor_rename
+</pre><p>Diagram files:</p><ul><li><code>class_diagram.puml</code></li><li><code>package_diagram.puml</code></li><li><code>class_diagram.mmd</code></li><li><code>package_diagram.mmd</code></li></ul>
+<h2>Skipped files (0)</h2>
+<p>None.</p>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({startOnLoad:true,maxTextSize:200000});</script>
+</body></html>

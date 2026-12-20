@@ -1,0 +1,27 @@
+CodeLens Lite report: colorama-case-study
+==================================================
+Modules           23
+Loc               1890
+Classes           19
+Methods           132
+Avg Complexity    1.75
+Max Complexity    8
+Skipped Files     0
+
+Smells found: 4
+  Duplicate Code  1
+  God Class       1
+  Long Method     2
+
+Top 10 smells:
+  [Long Method] colorama/tests/ansitowin32_test.py:240 AnsiToWin32Test.test_native_windows_ansi - 43 lines (limit 30)
+  [Long Method] colorama/tests/initialise_test.py:125 JustFixWindowsConsoleTest.testJustFixWindowsConsole - 57 lines (limit 30)
+  [God Class] colorama/tests/ansitowin32_test.py:53 AnsiToWin32Test - 18 methods (limit 15)
+  [Duplicate Code] colorama/tests/winterm_test.py:97 - 5 lines duplicated at colorama/tests/winterm_test.py:112
+
+Most complex methods:
+    8  colorama.ansitowin32.AnsiToWin32.extract_params (line 212)
+    8  colorama.ansitowin32.AnsiToWin32.call_win32 (line 236)
+    6  colorama.ansitowin32.StreamWrapper.isatty (line 55)
+    6  colorama.ansitowin32.AnsiToWin32._detect_conversion (line 115)
+    6  colorama.initialise.init (line 33)

@@ -1,0 +1,94 @@
+flowchart LR
+  subgraph pkg__root_["(root)"]
+    codelens["codelens"]
+    tests["tests"]
+  end
+  subgraph pkg_codelens["codelens"]
+    codelens___main__["__main__"]
+    codelens_analyzer["analyzer"]
+    codelens_cli["cli"]
+    codelens_git_ops["git_ops"]
+    codelens_parser["parser"]
+    codelens_refactor["refactor"]
+    codelens_report["report"]
+    codelens_uml["uml"]
+  end
+  subgraph pkg_codelens_analyzer["codelens.analyzer"]
+    codelens_analyzer_metrics["metrics"]
+    codelens_analyzer_rules["rules"]
+    codelens_analyzer_smell_detector["smell_detector"]
+  end
+  subgraph pkg_codelens_cli["codelens.cli"]
+    codelens_cli_main["main"]
+  end
+  subgraph pkg_codelens_git_ops["codelens.git_ops"]
+    codelens_git_ops_repo_manager["repo_manager"]
+  end
+  subgraph pkg_codelens_parser["codelens.parser"]
+    codelens_parser_base["base"]
+    codelens_parser_models["models"]
+    codelens_parser_parser_factory["parser_factory"]
+    codelens_parser_python_parser["python_parser"]
+  end
+  subgraph pkg_codelens_refactor["codelens.refactor"]
+    codelens_refactor_command["command"]
+    codelens_refactor_extract_method["extract_method"]
+    codelens_refactor_refactorer["refactorer"]
+    codelens_refactor_rename["rename"]
+  end
+  subgraph pkg_codelens_report["codelens.report"]
+    codelens_report_summary["summary"]
+  end
+  subgraph pkg_codelens_uml["codelens.uml"]
+    codelens_uml_diagram_generator["diagram_generator"]
+    codelens_uml_plantuml_writer["plantuml_writer"]
+  end
+  subgraph pkg_tests["tests"]
+    tests_conftest["conftest"]
+    tests_test_analyzer["test_analyzer"]
+    tests_test_git_uml_report_cli["test_git_uml_report_cli"]
+    tests_test_parser["test_parser"]
+    tests_test_refactor["test_refactor"]
+  end
+  codelens___main__ --> codelens_cli_main
+  codelens_analyzer_metrics --> codelens_parser_models
+  codelens_analyzer_smell_detector --> codelens_analyzer_rules
+  codelens_cli_main --> codelens_analyzer_metrics
+  codelens_cli_main --> codelens_analyzer_smell_detector
+  codelens_cli_main --> codelens_git_ops_repo_manager
+  codelens_cli_main --> codelens_parser_parser_factory
+  codelens_cli_main --> codelens_refactor_command
+  codelens_cli_main --> codelens_refactor_extract_method
+  codelens_cli_main --> codelens_refactor_refactorer
+  codelens_cli_main --> codelens_refactor_rename
+  codelens_cli_main --> codelens_report_summary
+  codelens_cli_main --> codelens_uml_diagram_generator
+  codelens_cli_main --> codelens_uml_plantuml_writer
+  codelens_parser_base --> codelens_parser_models
+  codelens_parser_parser_factory --> codelens_parser_python_parser
+  codelens_parser_python_parser --> codelens_parser_base
+  codelens_parser_python_parser --> codelens_parser_models
+  codelens_refactor_extract_method --> codelens_refactor_command
+  codelens_refactor_refactorer --> codelens_analyzer_metrics
+  codelens_refactor_refactorer --> codelens_analyzer_smell_detector
+  codelens_refactor_refactorer --> codelens_parser_parser_factory
+  codelens_refactor_refactorer --> codelens_refactor_command
+  codelens_refactor_rename --> codelens_parser_base
+  codelens_refactor_rename --> codelens_refactor_command
+  codelens_uml_diagram_generator --> codelens_parser_models
+  tests_conftest --> codelens_parser_parser_factory
+  tests_test_analyzer --> codelens_analyzer_metrics
+  tests_test_analyzer --> codelens_analyzer_rules
+  tests_test_analyzer --> codelens_analyzer_smell_detector
+  tests_test_analyzer --> codelens_parser_parser_factory
+  tests_test_git_uml_report_cli --> codelens_cli_main
+  tests_test_git_uml_report_cli --> codelens_git_ops_repo_manager
+  tests_test_git_uml_report_cli --> codelens_uml_diagram_generator
+  tests_test_git_uml_report_cli --> codelens_uml_plantuml_writer
+  tests_test_parser --> codelens_parser_models
+  tests_test_parser --> codelens_parser_parser_factory
+  tests_test_parser --> codelens_parser_python_parser
+  tests_test_refactor --> codelens_refactor_command
+  tests_test_refactor --> codelens_refactor_extract_method
+  tests_test_refactor --> codelens_refactor_refactorer
+  tests_test_refactor --> codelens_refactor_rename

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>CodeLens Lite - colorama-case-study</title>
+<style>
+body{font-family:system-ui,Segoe UI,sans-serif;margin:2rem auto;max-width:1100px;
+color:#1d1d1f;padding:0 1rem}
+h1{margin-bottom:.2rem}.sub{color:#666;margin-top:0}
+.cards{display:flex;gap:1rem;flex-wrap:wrap}
+.card{border:1px solid #ddd;border-radius:8px;padding:.8rem 1.2rem;min-width:120px}
+.card b{display:block;font-size:1.6rem}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.9rem}
+th,td{border-bottom:1px solid #e5e5e5;padding:.4rem .6rem;text-align:left}
+th{background:#f5f5f7}
+.mermaid{border:1px solid #ddd;border-radius:8px;padding:1rem;overflow:auto}
+</style></head><body>
+<h1>CodeLens Lite report</h1><p class="sub">colorama-case-study</p>
+<div class="cards"><div class="card"><b>23</b>modules</div><div class="card"><b>1890</b>loc</div><div class="card"><b>19</b>classes</div><div class="card"><b>132</b>methods</div><div class="card"><b>1.75</b>avg complexity</div><div class="card"><b>8</b>max complexity</div><div class="card"><b>4</b>smells</div></div>
+<h2>Code smells (4)</h2>
+<table><thead><tr><th>Smell</th><th>Location</th><th>Details</th></tr></thead><tbody><tr><td>Long Method</td><td>colorama/tests/ansitowin32_test.py:240 AnsiToWin32Test.test_native_windows_ansi</td><td>43 lines (limit 30)</td></tr><tr><td>Long Method</td><td>colorama/tests/initialise_test.py:125 JustFixWindowsConsoleTest.testJustFixWindowsConsole</td><td>57 lines (limit 30)</td></tr><tr><td>God Class</td><td>colorama/tests/ansitowin32_test.py:53 AnsiToWin32Test</td><td>18 methods (limit 15)</td></tr><tr><td>Duplicate Code</td><td>colorama/tests/winterm_test.py:97</td><td>5 lines duplicated at colorama/tests/winterm_test.py:112</td></tr></tbody></table>
+<h2>Module metrics</h2>
+<table><thead><tr><th>Module</th><th>LOC</th><th>Classes</th><th>Methods</th><th>Coupling</th><th>Avg CC</th><th>Max CC</th></tr></thead><tbody><tr><td>colorama</td><td>7</td><td>0</td><td>0</td><td>3</td><td>0.0</td><td>0</td></tr><tr><td>colorama.ansi</td><td>102</td><td>5</td><td>10</td><td>0</td><td>1.2</td><td>3</td></tr><tr><td>colorama.ansitowin32</td><td>275</td><td>2</td><td>24</td><td>6</td><td>3.04</td><td>8</td></tr><tr><td>colorama.initialise</td><td>122</td><td>0</td><td>9</td><td>4</td><td>3.0</td><td>6</td></tr><tr><td>colorama.tests</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0.0</td><td>0</td></tr><tr><td>colorama.tests.ansi_test</td><td>76</td><td>1</td><td>5</td><td>4</td><td>1.0</td><td>1</td></tr><tr><td>colorama.tests.ansitowin32_test</td><td>286</td><td>2</td><td>24</td><td>7</td><td>1.25</td><td>3</td></tr><tr><td>colorama.tests.initialise_test</td><td>185</td><td>2</td><td>17</td><td>6</td><td>1.18</td><td>4</td></tr><tr><td>colorama.tests.isatty_test</td><td>57</td><td>1</td><td>8</td><td>4</td><td>1.0</td><td>1</td></tr><tr><td>colorama.tests.utils</td><td>49</td><td>2</td><td>6</td><td>4</td><td>1.0</td><td>1</td></tr><tr><td>colorama.tests.winterm_test</td><td>127</td><td>1</td><td>8</td><td>4</td><td>1.0</td><td>1</td></tr><tr><td>colorama.win32</td><td>180</td><td>0</td><td>0</td><td>1</td><td>0.0</td><td>0</td></tr><tr><td>colorama.winterm</td><td>195</td><td>3</td><td>16</td><td>2</td><td>2.19</td><td>5</td></tr><tr><td>demos.demo01</td><td>47</td><td>0</td><td>0</td><td>3</td><td>0.0</td><td>0</td></tr><tr><td>demos.demo02</td><td>23</td><td>0</td><td>0</td><td>2</td><td>0.0</td><td>0</td></tr><tr><td>demos.demo03</td><td>15</td><td>0</td><td>0</td><td>2</td><td>0.0</td><td>0</td></tr><tr><td>demos.demo04</td><td>12</td><td>0</td><td>0</td><td>3</td><td>0.0</td><td>0</td></tr><tr><td>demos.demo05</td><td>21</td><td>0</td><td>0</td><td>3</td><td>0.0</td><td>0</td></tr><tr><td>demos.demo06</td><td>41</td><td>0</td><td>1</td><td>4</td><td>3.0</td><td>3</td></tr><tr><td>demos.demo07</td><td>26</td><td>0</td><td>1</td><td>2</td><td>1.0</td><td>1</td></tr><tr><td>demos.demo08</td><td>14</td><td>0</td><td>1</td><td>2</td><td>1.0</td><td>1</td></tr><tr><td>demos.demo09</td><td>21</td><td>0</td><td>2</td><td>2</td><td>1.0</td><td>1</td></tr><tr><td>demos.fixpath</td><td>8</td><td>0</td><td>0</td><td>2</td><td>0.0</td><td>0</td></tr></tbody></table>
+<h2>Most complex methods</h2>
+<table><thead><tr><th>Module</th><th>Method</th><th>Line</th><th>LOC</th><th>Complexity</th></tr></thead><tbody><tr><td>colorama.ansitowin32</td><td>AnsiToWin32.extract_params</td><td>212</td><td>12</td><td>8</td></tr><tr><td>colorama.ansitowin32</td><td>AnsiToWin32.call_win32</td><td>236</td><td>20</td><td>8</td></tr><tr><td>colorama.ansitowin32</td><td>StreamWrapper.isatty</td><td>55</td><td>11</td><td>6</td></tr><tr><td>colorama.ansitowin32</td><td>AnsiToWin32._detect_conversion</td><td>115</td><td>16</td><td>6</td></tr><tr><td>colorama.initialise</td><td>init</td><td>33</td><td>26</td><td>6</td></tr><tr><td>colorama.ansitowin32</td><td>AnsiToWin32.__init__</td><td>87</td><td>27</td><td>5</td></tr><tr><td>colorama.ansitowin32</td><td>AnsiToWin32.convert_osc</td><td>258</td><td>14</td><td>5</td></tr><tr><td>colorama.initialise</td><td>just_fix_windows_console</td><td>68</td><td>14</td><td>5</td></tr><tr><td>colorama.winterm</td><td>WinTerm.erase_screen</td><td>121</td><td>29</td><td>5</td></tr><tr><td>colorama.winterm</td><td>enable_vt_processing</td><td>178</td><td>18</td><td>5</td></tr><tr><td>colorama.ansitowin32</td><td>AnsiToWin32.write</td><td>167</td><td>8</td><td>4</td></tr><tr><td>colorama.ansitowin32</td><td>AnsiToWin32.reset_all</td><td>177</td><td>5</td><td>4</td></tr><tr><td>colorama.tests.initialise_test</td><td>JustFixWindowsConsoleTest.testJustFixWindowsConsole</td><td>125</td><td>57</td><td>4</td></tr><tr><td>colorama.winterm</td><td>WinTerm.erase_line</td><td>151</td><td>22</td><td>4</td></tr><tr><td>colorama.ansi</td><td>AnsiCodes.__init__</td><td>26</td><td>8</td><td>3</td></tr><tr><td>colorama.ansitowin32</td><td>AnsiToWin32.should_wrap</td><td>132</td><td>9</td><td>3</td></tr><tr><td>colorama.ansitowin32</td><td>AnsiToWin32.build_win32_calls</td><td>142</td><td>14</td><td>3</td></tr><tr><td>colorama.ansitowin32</td><td>AnsiToWin32._default_params</td><td>227</td><td>7</td><td>3</td></tr><tr><td>colorama.initialise</td><td>deinit</td><td>61</td><td>5</td><td>3</td></tr><tr><td>colorama.initialise</td><td>_wrap_std_streams_if_converting</td><td>84</td><td>11</td><td>3</td></tr><tr><td>colorama.initialise</td><td>reinit</td><td>105</td><td>5</td><td>3</td></tr><tr><td>colorama.initialise</td><td>wrap_stream</td><td>112</td><td>7</td><td>3</td></tr><tr><td>colorama.tests.ansitowin32_test</td><td>AnsiToWin32Test.testWriteAndConvertStripsAllValidAnsi</td><td>123</td><td>25</td><td>3</td></tr><tr><td>colorama.winterm</td><td>WinTerm.fore</td><td>60</td><td>10</td><td>3</td></tr><tr><td>colorama.winterm</td><td>WinTerm.back</td><td>71</td><td>10</td><td>3</td></tr></tbody></table>
+<h2>Diagrams</h2><h3>Class Diagram</h3><pre class="mermaid">classDiagram
+  class AnsiCodes {
+    &lt;&lt;colorama.ansi&gt;&gt;
+    +__init__()
+  }
+  class AnsiCursor {
+    &lt;&lt;colorama.ansi&gt;&gt;
+    +UP(n)
+    +DOWN(n)
+    +FORWARD(n)
+    +BACK(n)
+    +POS(x, y)
+  }
+  class AnsiFore {
+    &lt;&lt;colorama.ansi&gt;&gt;
+    -BLACK
+    -RED
+    -GREEN
+    -YELLOW
+    -BLUE
+    -MAGENTA
+    -CYAN
+    -WHITE
+    -RESET
+    -LIGHTBLACK_EX
+    -LIGHTRED_EX
+    -LIGHTGREEN_EX
+    -LIGHTYELLOW_EX
+    -LIGHTBLUE_EX
+    -LIGHTMAGENTA_EX
+    -LIGHTCYAN_EX
+    -LIGHTWHITE_EX
+  }
+  class AnsiBack {
+    &lt;&lt;colorama.ansi&gt;&gt;
+    -BLACK
+    -RED
+    -GREEN
+    -YELLOW
+    -BLUE
+    -MAGENTA
+    -CYAN
+    -WHITE
+    -RESET
+    -LIGHTBLACK_EX
+    -LIGHTRED_EX
+    -LIGHTGREEN_EX
+    -LIGHTYELLOW_EX
+    -LIGHTBLUE_EX
+    -LIGHTMAGENTA_EX
+    -LIGHTCYAN_EX
+    -LIGHTWHITE_EX
+  }
+  class AnsiStyle {
+    &lt;&lt;colorama.ansi&gt;&gt;
+    -BRIGHT
+    -DIM
+    -NORMAL
+    -RESET_ALL
+  }
+  class StreamWrapper {
+    &lt;&lt;colorama.ansitowin32&gt;&gt;
+    -__wrapped
+    -__convertor
+    -__dict__
+    +__init__(wrapped, converter)
+    +__getattr__(name)
+    +__enter__()
+    +__exit__()
+    +__setstate__(state)
+    +__getstate__()
+    +write(text)
+    +isatty()
+    +closed()
+  }
+  class AnsiToWin32 {
+    &lt;&lt;colorama.ansitowin32&gt;&gt;
+    -ANSI_CSI_RE
+    -ANSI_OSC_RE
+    -wrapped
+    -autoreset
+    -stream
+    -strip
+    -convert
+    -win32_calls
+    -on_stderr
+    +__init__(wrapped, convert, strip, autoreset)
+    -_detect_conversion(wrapped)
+    +should_wrap()
+    +build_win32_calls()
+    -_color_calls(ansi_codes, setter)
+    +write(text)
+    +reset_all()
+    +write_and_convert(text)
+    +write_plain_text(text, start, end)
+    +convert_ansi(paramstring, command)
+    +extract_params(command, paramstring)
+    -_default_params(command)
+    +call_win32(command, params)
+    +convert_osc(text)
+    +flush()
+  }
+  class AnsiTest {
+    &lt;&lt;colorama.tests.ansi_test&gt;&gt;
+    +setUp()
+    +tearDown()
+    +testForeAttributes()
+    +testBackAttributes()
+    +testStyleAttributes()
+  }
+  class StreamWrapperTest {
+    &lt;&lt;colorama.tests.ansitowin32_test&gt;&gt;
+    +testIsAProxy()
+    +testDelegatesWrite()
+    +testDelegatesContext()
+    +testProxyNoContextManager()
+    +test_closed_shouldnt_raise_on_closed_stream()
+    +test_closed_shouldnt_raise_on_detached_stream()
+  }
+  class AnsiToWin32Test {
+    &lt;&lt;colorama.tests.ansitowin32_test&gt;&gt;
+    +testInit()
+    +testStripIsTrueOnWindows()
+    +testStripIsFalseOffWindows()
+    +testWriteStripsAnsi()
+    +testWriteDoesNotStripAnsi()
+    +assert_autoresets(convert, autoreset)
+    +testWriteAutoresets()
+    +testWriteAndConvertWritesPlainText()
+    +testWriteAndConvertStripsAllValidAnsi()
+    +testWriteAndConvertSkipsEmptySnippets()
+    +testWriteAndConvertCallsWin32WithParamsAndCommand()
+    +test_reset_all_shouldnt_raise_on_closed_orig_stdout()
+    +test_wrap_shouldnt_raise_on_closed_orig_stdout()
+    +test_wrap_shouldnt_raise_on_missing_closed_attr()
+    +testExtractParams()
+    +testCallWin32UsesLookup()
+    +test_osc_codes()
+    +test_native_windows_ansi()
+  }
+  class InitTest {
+    &lt;&lt;colorama.tests.initialise_test&gt;&gt;
+    +setUp()
+    +tearDown()
+    +assertWrapped()
+    +assertNotWrapped()
+    +testInitWrapsOnWindows(_)
+    +testInitDoesntWrapOnEmulatedWindows(_)
+    +testInitDoesntWrapOnNonWindows()
+    +testInitDoesntWrapIfNone()
+    +testInitAutoresetOnWrapsOnAllPlatforms()
+    +testInitWrapOffDoesntWrapOnWindows()
+    +testInitWrapOffIncompatibleWithAutoresetOn()
+    +testAutoResetPassedOn(mockATW32, _)
+    +testAutoResetChangeable(mockATW32)
+    +testAtexitRegisteredOnlyOnce(mockRegister)
+  }
+  class JustFixWindowsConsoleTest {
+    &lt;&lt;colorama.tests.initialise_test&gt;&gt;
+    -_reset()
+    +tearDown()
+    +testJustFixWindowsConsole()
+  }
+  class IsattyTest {
+    &lt;&lt;colorama.tests.isatty_test&gt;&gt;
+    +test_TTY()
+    +test_nonTTY()
+    +test_withPycharm()
+    +test_withPycharmTTYOverride()
+    +test_withPycharmNonTTYOverride()
+    +test_withPycharmNoneOverride()
+    +test_withPycharmStreamWrapped()
+  }
+  class StreamTTY {
+    &lt;&lt;colorama.tests.utils&gt;&gt;
+    +isatty()
+  }
+  class StreamNonTTY {
+    &lt;&lt;colorama.tests.utils&gt;&gt;
+    +isatty()
+  }
+  class WinTermTest {
+    &lt;&lt;colorama.tests.winterm_test&gt;&gt;
+    +testInit(mockWin32)
+    +testGetAttrs()
+    +testResetAll(mockWin32)
+    +testFore()
+    +testBack()
+    +testStyle()
+    +testSetConsole(mockWin32)
+    +testSetConsoleOnStderr(mockWin32)
+  }
+  class WinColor {
+    &lt;&lt;colorama.winterm&gt;&gt;
+    -BLACK
+    -BLUE
+    -GREEN
+    -CYAN
+    -RED
+    -MAGENTA
+    -YELLOW
+    -GREY
+  }
+  class WinStyle {
+    &lt;&lt;colorama.winterm&gt;&gt;
+    -NORMAL
+    -BRIGHT
+    -BRIGHT_BACKGROUND
+  }
+  class WinTerm {
+    &lt;&lt;colorama.winterm&gt;&gt;
+    -_default
+    -_default_fore
+    -_default_back
+    -_default_style
+    -_light
+    -_fore
+    -_back
+    -_style
+    +__init__()
+    +get_attrs()
+    +set_attrs(value)
+    +reset_all(on_stderr)
+    +fore(fore, light, on_stderr)
+    +back(back, light, on_stderr)
+    +style(style, on_stderr)
+    +set_console(attrs, on_stderr)
+    -_handle(on_stderr)
+    +get_position(handle)
+    +set_cursor_position(position, on_stderr)
+    +cursor_adjust(x, y, on_stderr)
+    +erase_screen(mode, on_stderr)
+    +erase_line(mode, on_stderr)
+    +set_title(title)
+  }
+  AnsiCodes &lt;|-- AnsiFore
+  AnsiCodes &lt;|-- AnsiBack
+  AnsiCodes &lt;|-- AnsiStyle
+  AnsiToWin32 --&gt; StreamWrapper
+</pre><h3>Package Diagram</h3><pre class="mermaid">flowchart LR
+  subgraph pkg__root_[&quot;(root)&quot;]
+    colorama[&quot;colorama&quot;]
+  end
+  subgraph pkg_colorama[&quot;colorama&quot;]
+    colorama_ansi[&quot;ansi&quot;]
+    colorama_ansitowin32[&quot;ansitowin32&quot;]
+    colorama_initialise[&quot;initialise&quot;]
+    colorama_tests[&quot;tests&quot;]
+    colorama_win32[&quot;win32&quot;]
+    colorama_winterm[&quot;winterm&quot;]
+  end
+  subgraph pkg_colorama_tests[&quot;colorama.tests&quot;]
+    colorama_tests_ansi_test[&quot;ansi_test&quot;]
+    colorama_tests_ansitowin32_test[&quot;ansitowin32_test&quot;]
+    colorama_tests_initialise_test[&quot;initialise_test&quot;]
+    colorama_tests_isatty_test[&quot;isatty_test&quot;]
+    colorama_tests_utils[&quot;utils&quot;]
+    colorama_tests_winterm_test[&quot;winterm_test&quot;]
+  end
+  subgraph pkg_demos[&quot;demos&quot;]
+    demos_demo01[&quot;demo01&quot;]
+    demos_demo02[&quot;demo02&quot;]
+    demos_demo03[&quot;demo03&quot;]
+    demos_demo04[&quot;demo04&quot;]
+    demos_demo05[&quot;demo05&quot;]
+    demos_demo06[&quot;demo06&quot;]
+    demos_demo07[&quot;demo07&quot;]
+    demos_demo08[&quot;demo08&quot;]
+    demos_demo09[&quot;demo09&quot;]
+    demos_fixpath[&quot;fixpath&quot;]
+  end
+  colorama --&gt; colorama_ansi
+  colorama --&gt; colorama_ansitowin32
+  colorama --&gt; colorama_initialise
+  colorama_ansitowin32 --&gt; colorama_ansi
+  colorama_ansitowin32 --&gt; colorama_win32
+  colorama_ansitowin32 --&gt; colorama_winterm
+  colorama_initialise --&gt; colorama_ansitowin32
+  colorama_tests_ansi_test --&gt; colorama_ansi
+  colorama_tests_ansi_test --&gt; colorama_ansitowin32
+  colorama_tests_ansitowin32_test --&gt; colorama_ansitowin32
+  colorama_tests_ansitowin32_test --&gt; colorama_tests_utils
+  colorama_tests_ansitowin32_test --&gt; colorama_win32
+  colorama_tests_initialise_test --&gt; colorama_ansitowin32
+  colorama_tests_initialise_test --&gt; colorama_initialise
+  colorama_tests_initialise_test --&gt; colorama_tests_utils
+  colorama_tests_isatty_test --&gt; colorama_ansitowin32
+  colorama_tests_isatty_test --&gt; colorama_tests_utils
+  colorama_tests_winterm_test --&gt; colorama_winterm
+  colorama_winterm --&gt; colorama_win32
+  demos_demo01 --&gt; colorama
+  demos_demo01 --&gt; demos_fixpath
+  demos_demo02 --&gt; colorama
+  demos_demo02 --&gt; demos_fixpath
+  demos_demo03 --&gt; colorama
+  demos_demo03 --&gt; demos_fixpath
+  demos_demo04 --&gt; colorama
+  demos_demo04 --&gt; demos_fixpath
+  demos_demo05 --&gt; colorama
+  demos_demo05 --&gt; demos_fixpath
+  demos_demo06 --&gt; colorama
+  demos_demo06 --&gt; demos_fixpath
+  demos_demo07 --&gt; colorama
+  demos_demo07 --&gt; demos_fixpath
+  demos_demo08 --&gt; colorama
+  demos_demo08 --&gt; demos_fixpath
+  demos_demo09 --&gt; colorama
+</pre><p>Diagram files:</p><ul><li><code>class_diagram.puml</code></li><li><code>package_diagram.puml</code></li><li><code>class_diagram.mmd</code></li><li><code>package_diagram.mmd</code></li></ul>
+<h2>Skipped files (0)</h2>
+<p>None.</p>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({startOnLoad:true,maxTextSize:200000});</script>
+</body></html>

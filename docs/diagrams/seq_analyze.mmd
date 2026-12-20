@@ -1,0 +1,38 @@
+sequenceDiagram
+  actor User
+  participant CLI as cli.main
+  participant RM as RepoManager
+  participant PF as ParserFactory
+  participant PP as PythonParser
+  participant MC as MetricsCollector
+  participant SD as SmellDetector
+  participant DG as DiagramGenerator
+  participant RP as report.summary
+  User->>CLI: codelens analyze <github-url>
+  CLI->>RM: clone(url)
+  RM->>RM: is_valid_url(url)
+  alt invalid URL / private / network error
+    RM-->>CLI: RepoError
+    CLI-->>User: "Error: ..." (exit 1)
+  else ok
+    RM-->>CLI: local path
+  end
+  CLI->>PF: create("python")
+  PF-->>CLI: PythonParser
+  CLI->>PP: parse_project(path)
+  loop every .py file
+    PP->>PP: ast.parse(file)
+    Note right of PP: SyntaxError → file skipped and logged
+  end
+  PP-->>CLI: ProjectModel
+  CLI->>MC: project.accept(collector)
+  MC-->>CLI: ProjectMetrics
+  CLI->>SD: detect(project)
+  loop each SmellRule
+    SD->>SD: rule.check(project, config)
+  end
+  SD-->>CLI: smells
+  CLI->>DG: class_diagram / package_diagram
+  DG-->>CLI: PlantUML + Mermaid text
+  CLI->>RP: write_reports(result, out_dir)
+  RP-->>User: report.html, report.txt, diagrams

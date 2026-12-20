@@ -1,0 +1,68 @@
+flowchart LR
+  subgraph pkg__root_["(root)"]
+    colorama["colorama"]
+  end
+  subgraph pkg_colorama["colorama"]
+    colorama_ansi["ansi"]
+    colorama_ansitowin32["ansitowin32"]
+    colorama_initialise["initialise"]
+    colorama_tests["tests"]
+    colorama_win32["win32"]
+    colorama_winterm["winterm"]
+  end
+  subgraph pkg_colorama_tests["colorama.tests"]
+    colorama_tests_ansi_test["ansi_test"]
+    colorama_tests_ansitowin32_test["ansitowin32_test"]
+    colorama_tests_initialise_test["initialise_test"]
+    colorama_tests_isatty_test["isatty_test"]
+    colorama_tests_utils["utils"]
+    colorama_tests_winterm_test["winterm_test"]
+  end
+  subgraph pkg_demos["demos"]
+    demos_demo01["demo01"]
+    demos_demo02["demo02"]
+    demos_demo03["demo03"]
+    demos_demo04["demo04"]
+    demos_demo05["demo05"]
+    demos_demo06["demo06"]
+    demos_demo07["demo07"]
+    demos_demo08["demo08"]
+    demos_demo09["demo09"]
+    demos_fixpath["fixpath"]
+  end
+  colorama --> colorama_ansi
+  colorama --> colorama_ansitowin32
+  colorama --> colorama_initialise
+  colorama_ansitowin32 --> colorama_ansi
+  colorama_ansitowin32 --> colorama_win32
+  colorama_ansitowin32 --> colorama_winterm
+  colorama_initialise --> colorama_ansitowin32
+  colorama_tests_ansi_test --> colorama_ansi
+  colorama_tests_ansi_test --> colorama_ansitowin32
+  colorama_tests_ansitowin32_test --> colorama_ansitowin32
+  colorama_tests_ansitowin32_test --> colorama_tests_utils
+  colorama_tests_ansitowin32_test --> colorama_win32
+  colorama_tests_initialise_test --> colorama_ansitowin32
+  colorama_tests_initialise_test --> colorama_initialise
+  colorama_tests_initialise_test --> colorama_tests_utils
+  colorama_tests_isatty_test --> colorama_ansitowin32
+  colorama_tests_isatty_test --> colorama_tests_utils
+  colorama_tests_winterm_test --> colorama_winterm
+  colorama_winterm --> colorama_win32
+  demos_demo01 --> colorama
+  demos_demo01 --> demos_fixpath
+  demos_demo02 --> colorama
+  demos_demo02 --> demos_fixpath
+  demos_demo03 --> colorama
+  demos_demo03 --> demos_fixpath
+  demos_demo04 --> colorama
+  demos_demo04 --> demos_fixpath
+  demos_demo05 --> colorama
+  demos_demo05 --> demos_fixpath
+  demos_demo06 --> colorama
+  demos_demo06 --> demos_fixpath
+  demos_demo07 --> colorama
+  demos_demo07 --> demos_fixpath
+  demos_demo08 --> colorama
+  demos_demo08 --> demos_fixpath
+  demos_demo09 --> colorama
