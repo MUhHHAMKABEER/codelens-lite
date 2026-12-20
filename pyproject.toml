@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codelens-lite"
+version = "1.0.0"
+description = "GitHub repository analyzer and refactoring advisor for Python code"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov", "pylint", "black"]
+
+[project.scripts]
+codelens = "codelens.cli.main:main"
+
+[tool.setuptools.packages.find]
+include = ["codelens*"]
+
+[tool.black]
+line-length = 100
+
+[tool.pylint.main]
+fail-under = 8
+
+[tool.pylint.format]
+max-line-length = 100
+
+[tool.pylint."messages control"]
+disable = ["too-few-public-methods", "too-many-arguments", "too-many-positional-arguments"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
