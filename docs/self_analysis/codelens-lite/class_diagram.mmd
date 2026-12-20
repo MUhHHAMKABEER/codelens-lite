@@ -1,0 +1,308 @@
+classDiagram
+  class ModuleMetrics {
+    <<codelens.analyzer.metrics>>
+    -module
+    -loc
+    -classes
+    -methods
+    -coupling
+    -max_complexity
+    -total_complexity
+    +avg_complexity()
+  }
+  class ProjectMetrics {
+    <<codelens.analyzer.metrics>>
+    -modules
+    -methods
+    +total_loc()
+    +total_classes()
+    +total_methods()
+    +avg_complexity()
+    +max_complexity()
+    +summary()
+    +to_dict()
+  }
+  class MetricsCollector {
+    <<codelens.analyzer.metrics>>
+    -result
+    -_module
+    -_class
+    +__init__()
+    +visit_module(module)
+    +visit_class()
+    +leave_class()
+    +visit_method(method)
+  }
+  class Smell {
+    <<codelens.analyzer.rules>>
+    -kind
+    -location
+    -message
+    -value
+    -threshold
+    +to_dict()
+  }
+  class SmellRule {
+    <<codelens.analyzer.rules>>
+    -name
+    -config_key
+    +check(project, config)
+    +settings(config)
+  }
+  class LongMethodRule {
+    <<codelens.analyzer.rules>>
+    -name
+    -config_key
+    +check(project, config)
+  }
+  class GodClassRule {
+    <<codelens.analyzer.rules>>
+    -name
+    -config_key
+    +check(project, config)
+  }
+  class HighCouplingRule {
+    <<codelens.analyzer.rules>>
+    -name
+    -config_key
+    +check(project, config)
+  }
+  class DuplicateCodeRule {
+    <<codelens.analyzer.rules>>
+    -name
+    -config_key
+    +check(project, config)
+    -_merge_runs(pairs, size)
+  }
+  class SmellDetector {
+    <<codelens.analyzer.smell_detector>>
+    -rules
+    -config
+    +__init__(rules, config)
+    +add_rule(rule)
+    +detect(project)
+  }
+  class RepoError {
+    <<codelens.git_ops.repo_manager>>
+  }
+  class RepoManager {
+    <<codelens.git_ops.repo_manager>>
+    -workspace
+    -_runner
+    +__init__(workspace, runner)
+    +is_valid_url(url)
+    +repo_name(url)
+    +explain(stderr)
+    -_run(args, cwd)
+    +clone(url)
+    +pull(path)
+    +list_branches(path)
+  }
+  class CodeParser {
+    <<codelens.parser.base>>
+    -extensions
+    -excluded_dirs
+    +__init__(excluded_dirs)
+    +parse_file(path, root)
+    +find_files(root)
+    +parse_project(root)
+  }
+  class MethodInfo {
+    <<codelens.parser.models>>
+    -name
+    -start_line
+    -end_line
+    -complexity
+    -params
+    +loc()
+    +is_private()
+    +accept(visitor)
+  }
+  class ClassInfo {
+    <<codelens.parser.models>>
+    -name
+    -start_line
+    -end_line
+    -bases
+    -methods
+    -attributes
+    -associations
+    +loc()
+    +accept(visitor)
+  }
+  class ModuleInfo {
+    <<codelens.parser.models>>
+    -name
+    -path
+    -classes
+    -functions
+    -imports
+    -source
+    +loc()
+    +package()
+    +accept(visitor)
+  }
+  class ProjectModel {
+    <<codelens.parser.models>>
+    -root
+    -modules
+    -skipped_files
+    +all_classes()
+    +accept(visitor)
+  }
+  class ModelVisitor {
+    <<codelens.parser.models>>
+    +visit_project(project)
+    +leave_project(project)
+    +visit_module(module)
+    +leave_module(module)
+    +visit_class()
+    +leave_class()
+    +visit_method(method)
+  }
+  class UnsupportedLanguageError {
+    <<codelens.parser.parser_factory>>
+  }
+  class ParserFactory {
+    <<codelens.parser.parser_factory>>
+    -_parsers
+    +register(language, parser_class)
+    +languages()
+    +create(language)
+  }
+  class PythonParser {
+    <<codelens.parser.python_parser>>
+    -extensions
+    +parse_file(path, root)
+    -_method(node)
+    -_class(node)
+    -_collect_self_attributes(function_node, attributes, associations)
+    -_imports(tree, name, path)
+  }
+  class RefactorError {
+    <<codelens.refactor.command>>
+  }
+  class RefactorCommand {
+    <<codelens.refactor.command>>
+    -kind
+    -snapshots
+    -description
+    +__init__()
+    -_apply()
+    +execute()
+    -_write(path, new_text)
+    +undo()
+    +to_record()
+    +from_record(record)
+  }
+  class _RestoredCommand {
+    <<codelens.refactor.command>>
+    -_apply()
+  }
+  class CommandHistory {
+    <<codelens.refactor.command>>
+    -file
+    +__init__(root)
+    -_load()
+    -_save(records)
+    +push(command)
+    +undo_last()
+    +__len__()
+  }
+  class ExtractMethodCommand {
+    <<codelens.refactor.extract_method>>
+    -kind
+    -description
+    +__init__(file, function, start, end, new_name)
+    -_block(func)
+    -_first_line(lines, block_start)
+    -_apply()
+  }
+  class Refactorer {
+    <<codelens.refactor.refactorer>>
+    -root
+    -config
+    -history
+    +__init__(root, config)
+    +apply(command)
+    +undo()
+  }
+  class RenameCommand {
+    <<codelens.refactor.rename>>
+    -kind
+    -only_file
+    -description
+    +__init__(root, old, new, only_file)
+    -_files()
+    -_apply()
+  }
+  class AnalysisResult {
+    <<codelens.report.summary>>
+    -name
+    -project
+    -metrics
+    -smells
+    -diagrams
+    +__init__(name, project, metrics, smells, diagrams)
+    +smell_counts()
+  }
+  class ClassBox {
+    <<codelens.uml.diagram_generator>>
+    -name
+    -module
+    -attributes
+    -methods
+    -bases
+    -associations
+  }
+  class ClassDiagramBuilder {
+    <<codelens.uml.diagram_generator>>
+    -boxes
+    -_module
+    +__init__()
+    +visit_module(module)
+    +visit_class()
+    +leave_project(project)
+  }
+  class DiagramGenerator {
+    <<codelens.uml.diagram_generator>>
+    -project
+    -classes
+    -dependencies
+    +__init__(project)
+    +packages()
+    +class_diagram(writer)
+    +package_diagram(writer)
+  }
+  class PlantUMLWriter {
+    <<codelens.uml.plantuml_writer>>
+    -extension
+    +class_diagram(classes)
+    +package_diagram(packages, dependencies)
+  }
+  class MermaidWriter {
+    <<codelens.uml.plantuml_writer>>
+    -extension
+    +class_diagram(classes)
+    +package_diagram(packages, dependencies)
+  }
+  class FakeGit {
+    <<tests.test_git_uml_report_cli>>
+    -calls
+    -result
+    +__init__(returncode, stdout, stderr)
+    +__call__(args)
+  }
+  ModelVisitor <|-- MetricsCollector
+  MetricsCollector --> ModuleMetrics
+  MetricsCollector --> ProjectMetrics
+  SmellRule <|-- LongMethodRule
+  SmellRule <|-- GodClassRule
+  SmellRule <|-- HighCouplingRule
+  SmellRule <|-- DuplicateCodeRule
+  CodeParser <|-- PythonParser
+  RefactorCommand <|-- _RestoredCommand
+  RefactorCommand <|-- ExtractMethodCommand
+  Refactorer --> CommandHistory
+  RefactorCommand <|-- RenameCommand
+  ModelVisitor <|-- ClassDiagramBuilder

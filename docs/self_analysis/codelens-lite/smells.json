@@ -1,0 +1,79 @@
+[
+  {
+    "kind": "Long Method",
+    "location": "codelens/analyzer/rules.py:49 LongMethodRule.check",
+    "message": "31 lines (limit 30)",
+    "value": 31,
+    "threshold": 30
+  },
+  {
+    "kind": "Long Method",
+    "location": "codelens/analyzer/rules.py:154 DuplicateCodeRule.check",
+    "message": "complexity 11 (limit 10)",
+    "value": 11,
+    "threshold": 10
+  },
+  {
+    "kind": "Long Method",
+    "location": "codelens/cli/main.py:108 build_parser",
+    "message": "57 lines (limit 30)",
+    "value": 57,
+    "threshold": 30
+  },
+  {
+    "kind": "Long Method",
+    "location": "codelens/parser/python_parser.py:98 PythonParser._class",
+    "message": "complexity 13 (limit 10)",
+    "value": 13,
+    "threshold": 10
+  },
+  {
+    "kind": "Long Method",
+    "location": "codelens/parser/python_parser.py:138 PythonParser._imports",
+    "message": "complexity 16 (limit 10)",
+    "value": 16,
+    "threshold": 10
+  },
+  {
+    "kind": "Long Method",
+    "location": "codelens/refactor/extract_method.py:74 ExtractMethodCommand._block",
+    "message": "complexity 13 (limit 10)",
+    "value": 13,
+    "threshold": 10
+  },
+  {
+    "kind": "Long Method",
+    "location": "codelens/refactor/extract_method.py:105 ExtractMethodCommand._apply",
+    "message": "45 lines (limit 30)",
+    "value": 45,
+    "threshold": 30
+  },
+  {
+    "kind": "Long Method",
+    "location": "codelens/refactor/extract_method.py:26 _find_function",
+    "message": "complexity 11 (limit 10)",
+    "value": 11,
+    "threshold": 10
+  },
+  {
+    "kind": "Long Method",
+    "location": "codelens/report/summary.py:73 html_report",
+    "message": "51 lines (limit 30)",
+    "value": 51,
+    "threshold": 30
+  },
+  {
+    "kind": "Long Method",
+    "location": "tests/test_parser.py:39 test_classes_methods_and_inheritance",
+    "message": "complexity 12 (limit 10)",
+    "value": 12,
+    "threshold": 10
+  },
+  {
+    "kind": "High Coupling",
+    "location": "codelens/cli/main.py",
+    "message": "imports 15 modules (limit 8)",
+    "value": 15,
+    "threshold": 8
+  }
+]

@@ -1,0 +1,223 @@
+@startuml
+skinparam classAttributeIconSize 0
+hide empty members
+class AnsiCodes <<colorama.ansi>> {
+  +__init__()
+}
+class AnsiCursor <<colorama.ansi>> {
+  +UP(n)
+  +DOWN(n)
+  +FORWARD(n)
+  +BACK(n)
+  +POS(x, y)
+}
+class AnsiFore <<colorama.ansi>> {
+  -BLACK
+  -RED
+  -GREEN
+  -YELLOW
+  -BLUE
+  -MAGENTA
+  -CYAN
+  -WHITE
+  -RESET
+  -LIGHTBLACK_EX
+  -LIGHTRED_EX
+  -LIGHTGREEN_EX
+  -LIGHTYELLOW_EX
+  -LIGHTBLUE_EX
+  -LIGHTMAGENTA_EX
+  -LIGHTCYAN_EX
+  -LIGHTWHITE_EX
+}
+class AnsiBack <<colorama.ansi>> {
+  -BLACK
+  -RED
+  -GREEN
+  -YELLOW
+  -BLUE
+  -MAGENTA
+  -CYAN
+  -WHITE
+  -RESET
+  -LIGHTBLACK_EX
+  -LIGHTRED_EX
+  -LIGHTGREEN_EX
+  -LIGHTYELLOW_EX
+  -LIGHTBLUE_EX
+  -LIGHTMAGENTA_EX
+  -LIGHTCYAN_EX
+  -LIGHTWHITE_EX
+}
+class AnsiStyle <<colorama.ansi>> {
+  -BRIGHT
+  -DIM
+  -NORMAL
+  -RESET_ALL
+}
+class StreamWrapper <<colorama.ansitowin32>> {
+  -__wrapped
+  -__convertor
+  -__dict__
+  +__init__(wrapped, converter)
+  +__getattr__(name)
+  +__enter__()
+  +__exit__()
+  +__setstate__(state)
+  +__getstate__()
+  +write(text)
+  +isatty()
+  +closed()
+}
+class AnsiToWin32 <<colorama.ansitowin32>> {
+  -ANSI_CSI_RE
+  -ANSI_OSC_RE
+  -wrapped
+  -autoreset
+  -stream
+  -strip
+  -convert
+  -win32_calls
+  -on_stderr
+  +__init__(wrapped, convert, strip, autoreset)
+  -_detect_conversion(wrapped)
+  +should_wrap()
+  +build_win32_calls()
+  -_color_calls(ansi_codes, setter)
+  +write(text)
+  +reset_all()
+  +write_and_convert(text)
+  +write_plain_text(text, start, end)
+  +convert_ansi(paramstring, command)
+  +extract_params(command, paramstring)
+  -_default_params(command)
+  +call_win32(command, params)
+  +convert_osc(text)
+  +flush()
+}
+class AnsiTest <<colorama.tests.ansi_test>> {
+  +setUp()
+  +tearDown()
+  +testForeAttributes()
+  +testBackAttributes()
+  +testStyleAttributes()
+}
+class StreamWrapperTest <<colorama.tests.ansitowin32_test>> {
+  +testIsAProxy()
+  +testDelegatesWrite()
+  +testDelegatesContext()
+  +testProxyNoContextManager()
+  +test_closed_shouldnt_raise_on_closed_stream()
+  +test_closed_shouldnt_raise_on_detached_stream()
+}
+class AnsiToWin32Test <<colorama.tests.ansitowin32_test>> {
+  +testInit()
+  +testStripIsTrueOnWindows()
+  +testStripIsFalseOffWindows()
+  +testWriteStripsAnsi()
+  +testWriteDoesNotStripAnsi()
+  +assert_autoresets(convert, autoreset)
+  +testWriteAutoresets()
+  +testWriteAndConvertWritesPlainText()
+  +testWriteAndConvertStripsAllValidAnsi()
+  +testWriteAndConvertSkipsEmptySnippets()
+  +testWriteAndConvertCallsWin32WithParamsAndCommand()
+  +test_reset_all_shouldnt_raise_on_closed_orig_stdout()
+  +test_wrap_shouldnt_raise_on_closed_orig_stdout()
+  +test_wrap_shouldnt_raise_on_missing_closed_attr()
+  +testExtractParams()
+  +testCallWin32UsesLookup()
+  +test_osc_codes()
+  +test_native_windows_ansi()
+}
+class InitTest <<colorama.tests.initialise_test>> {
+  +setUp()
+  +tearDown()
+  +assertWrapped()
+  +assertNotWrapped()
+  +testInitWrapsOnWindows(_)
+  +testInitDoesntWrapOnEmulatedWindows(_)
+  +testInitDoesntWrapOnNonWindows()
+  +testInitDoesntWrapIfNone()
+  +testInitAutoresetOnWrapsOnAllPlatforms()
+  +testInitWrapOffDoesntWrapOnWindows()
+  +testInitWrapOffIncompatibleWithAutoresetOn()
+  +testAutoResetPassedOn(mockATW32, _)
+  +testAutoResetChangeable(mockATW32)
+  +testAtexitRegisteredOnlyOnce(mockRegister)
+}
+class JustFixWindowsConsoleTest <<colorama.tests.initialise_test>> {
+  -_reset()
+  +tearDown()
+  +testJustFixWindowsConsole()
+}
+class IsattyTest <<colorama.tests.isatty_test>> {
+  +test_TTY()
+  +test_nonTTY()
+  +test_withPycharm()
+  +test_withPycharmTTYOverride()
+  +test_withPycharmNonTTYOverride()
+  +test_withPycharmNoneOverride()
+  +test_withPycharmStreamWrapped()
+}
+class StreamTTY <<colorama.tests.utils>> {
+  +isatty()
+}
+class StreamNonTTY <<colorama.tests.utils>> {
+  +isatty()
+}
+class WinTermTest <<colorama.tests.winterm_test>> {
+  +testInit(mockWin32)
+  +testGetAttrs()
+  +testResetAll(mockWin32)
+  +testFore()
+  +testBack()
+  +testStyle()
+  +testSetConsole(mockWin32)
+  +testSetConsoleOnStderr(mockWin32)
+}
+class WinColor <<colorama.winterm>> {
+  -BLACK
+  -BLUE
+  -GREEN
+  -CYAN
+  -RED
+  -MAGENTA
+  -YELLOW
+  -GREY
+}
+class WinStyle <<colorama.winterm>> {
+  -NORMAL
+  -BRIGHT
+  -BRIGHT_BACKGROUND
+}
+class WinTerm <<colorama.winterm>> {
+  -_default
+  -_default_fore
+  -_default_back
+  -_default_style
+  -_light
+  -_fore
+  -_back
+  -_style
+  +__init__()
+  +get_attrs()
+  +set_attrs(value)
+  +reset_all(on_stderr)
+  +fore(fore, light, on_stderr)
+  +back(back, light, on_stderr)
+  +style(style, on_stderr)
+  +set_console(attrs, on_stderr)
+  -_handle(on_stderr)
+  +get_position(handle)
+  +set_cursor_position(position, on_stderr)
+  +cursor_adjust(x, y, on_stderr)
+  +erase_screen(mode, on_stderr)
+  +erase_line(mode, on_stderr)
+  +set_title(title)
+}
+AnsiCodes <|-- AnsiFore
+AnsiCodes <|-- AnsiBack
+AnsiCodes <|-- AnsiStyle
+AnsiToWin32 --> StreamWrapper
+@enduml

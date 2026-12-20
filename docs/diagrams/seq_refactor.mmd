@@ -1,0 +1,31 @@
+sequenceDiagram
+  actor User
+  participant CLI as cli.main
+  participant R as Refactorer
+  participant C as ExtractMethodCommand
+  participant H as CommandHistory
+  participant FS as Source files
+  User->>CLI: codelens extract <folder> <file> <func> <start> <end> <name>
+  CLI->>C: new ExtractMethodCommand(...)
+  CLI->>R: apply(command)
+  R->>R: snapshot() → metrics before
+  R->>C: execute()
+  C->>FS: read file, ast.parse
+  C->>C: find block, params, return values
+  alt block has return/yield or bad range
+    C-->>R: RefactorError (files restored)
+    R-->>CLI: error
+    CLI-->>User: "Error: ..."
+  else ok
+    C->>FS: save original, write new code
+    C-->>R: changed files
+    R->>H: push(command record)
+    R->>R: snapshot() → metrics after
+    R-->>CLI: changed, before, after
+    CLI-->>User: before/after table
+  end
+  User->>CLI: codelens undo <folder>
+  CLI->>R: undo()
+  R->>H: undo_last()
+  H->>FS: write original text back
+  CLI-->>User: "Undone: ..."

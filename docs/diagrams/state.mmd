@@ -1,0 +1,17 @@
+stateDiagram-v2
+  [*] --> Created : analyze command
+  Created --> Cloning : target is a URL
+  Created --> Parsing : target is a local folder
+  Cloning --> Failed : invalid URL / private / network error
+  Cloning --> Parsing : clone or pull OK
+  Parsing --> Parsing : syntax error → skip file, log
+  Parsing --> Measuring : all files read
+  Measuring --> Detecting : metrics ready
+  Detecting --> Diagramming : smells ready
+  Diagramming --> Reporting : diagrams ready
+  Reporting --> Completed : files written
+  Completed --> Refactoring : rename / extract
+  Refactoring --> Completed : applied, metrics compared
+  Refactoring --> Completed : undo
+  Failed --> [*]
+  Completed --> [*]
