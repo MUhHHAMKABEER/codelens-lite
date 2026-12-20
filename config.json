@@ -1,0 +1,6 @@
+{
+  "long_method": {"max_lines": 30, "max_complexity": 10},
+  "god_class": {"max_methods": 15, "max_loc": 400},
+  "high_coupling": {"max_imports": 8},
+  "duplicate_code": {"min_lines": 5}
+}
