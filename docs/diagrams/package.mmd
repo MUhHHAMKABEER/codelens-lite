@@ -1,0 +1,18 @@
+flowchart TB
+  cli["cli<br/><small>main.py: commands</small>"]
+  git_ops["git_ops<br/><small>repo_manager.py</small>"]
+  parser["parser<br/><small>models, base, python_parser, parser_factory</small>"]
+  analyzer["analyzer<br/><small>metrics, rules, smell_detector</small>"]
+  refactor["refactor<br/><small>command, rename, extract_method, refactorer</small>"]
+  uml["uml<br/><small>diagram_generator, plantuml_writer</small>"]
+  report["report<br/><small>summary.py</small>"]
+  cli --> git_ops
+  cli --> parser
+  cli --> analyzer
+  cli --> refactor
+  cli --> uml
+  cli --> report
+  analyzer --> parser
+  refactor --> analyzer
+  refactor --> parser
+  uml --> parser

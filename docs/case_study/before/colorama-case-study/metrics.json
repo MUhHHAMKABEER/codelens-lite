@@ -1,0 +1,1133 @@
+{
+  "summary": {
+    "modules": 23,
+    "loc": 1887,
+    "classes": 19,
+    "methods": 127,
+    "avg_complexity": 1.8,
+    "max_complexity": 10
+  },
+  "modules": [
+    {
+      "module": "colorama",
+      "loc": 7,
+      "classes": 0,
+      "methods": 0,
+      "coupling": 3,
+      "max_complexity": 0,
+      "total_complexity": 0,
+      "avg_complexity": 0.0
+    },
+    {
+      "module": "colorama.ansi",
+      "loc": 102,
+      "classes": 5,
+      "methods": 10,
+      "coupling": 0,
+      "max_complexity": 3,
+      "total_complexity": 12,
+      "avg_complexity": 1.2
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "loc": 277,
+      "classes": 2,
+      "methods": 21,
+      "coupling": 6,
+      "max_complexity": 10,
+      "total_complexity": 69,
+      "avg_complexity": 3.29
+    },
+    {
+      "module": "colorama.initialise",
+      "loc": 117,
+      "classes": 0,
+      "methods": 8,
+      "coupling": 4,
+      "max_complexity": 7,
+      "total_complexity": 26,
+      "avg_complexity": 3.25
+    },
+    {
+      "module": "colorama.tests",
+      "loc": 1,
+      "classes": 0,
+      "methods": 0,
+      "coupling": 0,
+      "max_complexity": 0,
+      "total_complexity": 0,
+      "avg_complexity": 0.0
+    },
+    {
+      "module": "colorama.tests.ansi_test",
+      "loc": 76,
+      "classes": 1,
+      "methods": 5,
+      "coupling": 4,
+      "max_complexity": 1,
+      "total_complexity": 5,
+      "avg_complexity": 1.0
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "loc": 286,
+      "classes": 2,
+      "methods": 24,
+      "coupling": 7,
+      "max_complexity": 3,
+      "total_complexity": 30,
+      "avg_complexity": 1.25
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "loc": 185,
+      "classes": 2,
+      "methods": 17,
+      "coupling": 6,
+      "max_complexity": 4,
+      "total_complexity": 20,
+      "avg_complexity": 1.18
+    },
+    {
+      "module": "colorama.tests.isatty_test",
+      "loc": 57,
+      "classes": 1,
+      "methods": 8,
+      "coupling": 4,
+      "max_complexity": 1,
+      "total_complexity": 8,
+      "avg_complexity": 1.0
+    },
+    {
+      "module": "colorama.tests.utils",
+      "loc": 49,
+      "classes": 2,
+      "methods": 6,
+      "coupling": 4,
+      "max_complexity": 1,
+      "total_complexity": 6,
+      "avg_complexity": 1.0
+    },
+    {
+      "module": "colorama.tests.winterm_test",
+      "loc": 127,
+      "classes": 1,
+      "methods": 8,
+      "coupling": 4,
+      "max_complexity": 1,
+      "total_complexity": 8,
+      "avg_complexity": 1.0
+    },
+    {
+      "module": "colorama.win32",
+      "loc": 180,
+      "classes": 0,
+      "methods": 0,
+      "coupling": 1,
+      "max_complexity": 0,
+      "total_complexity": 0,
+      "avg_complexity": 0.0
+    },
+    {
+      "module": "colorama.winterm",
+      "loc": 195,
+      "classes": 3,
+      "methods": 15,
+      "coupling": 2,
+      "max_complexity": 6,
+      "total_complexity": 38,
+      "avg_complexity": 2.53
+    },
+    {
+      "module": "demos.demo01",
+      "loc": 47,
+      "classes": 0,
+      "methods": 0,
+      "coupling": 3,
+      "max_complexity": 0,
+      "total_complexity": 0,
+      "avg_complexity": 0.0
+    },
+    {
+      "module": "demos.demo02",
+      "loc": 23,
+      "classes": 0,
+      "methods": 0,
+      "coupling": 2,
+      "max_complexity": 0,
+      "total_complexity": 0,
+      "avg_complexity": 0.0
+    },
+    {
+      "module": "demos.demo03",
+      "loc": 15,
+      "classes": 0,
+      "methods": 0,
+      "coupling": 2,
+      "max_complexity": 0,
+      "total_complexity": 0,
+      "avg_complexity": 0.0
+    },
+    {
+      "module": "demos.demo04",
+      "loc": 12,
+      "classes": 0,
+      "methods": 0,
+      "coupling": 3,
+      "max_complexity": 0,
+      "total_complexity": 0,
+      "avg_complexity": 0.0
+    },
+    {
+      "module": "demos.demo05",
+      "loc": 21,
+      "classes": 0,
+      "methods": 0,
+      "coupling": 3,
+      "max_complexity": 0,
+      "total_complexity": 0,
+      "avg_complexity": 0.0
+    },
+    {
+      "module": "demos.demo06",
+      "loc": 41,
+      "classes": 0,
+      "methods": 1,
+      "coupling": 4,
+      "max_complexity": 3,
+      "total_complexity": 3,
+      "avg_complexity": 3.0
+    },
+    {
+      "module": "demos.demo07",
+      "loc": 26,
+      "classes": 0,
+      "methods": 1,
+      "coupling": 2,
+      "max_complexity": 1,
+      "total_complexity": 1,
+      "avg_complexity": 1.0
+    },
+    {
+      "module": "demos.demo08",
+      "loc": 14,
+      "classes": 0,
+      "methods": 1,
+      "coupling": 2,
+      "max_complexity": 1,
+      "total_complexity": 1,
+      "avg_complexity": 1.0
+    },
+    {
+      "module": "demos.demo09",
+      "loc": 21,
+      "classes": 0,
+      "methods": 2,
+      "coupling": 2,
+      "max_complexity": 1,
+      "total_complexity": 2,
+      "avg_complexity": 1.0
+    },
+    {
+      "module": "demos.fixpath",
+      "loc": 8,
+      "classes": 0,
+      "methods": 0,
+      "coupling": 2,
+      "max_complexity": 0,
+      "total_complexity": 0,
+      "avg_complexity": 0.0
+    }
+  ],
+  "methods": [
+    {
+      "module": "colorama.ansi",
+      "name": "AnsiCodes.__init__",
+      "line": 26,
+      "loc": 8,
+      "complexity": 3
+    },
+    {
+      "module": "colorama.ansi",
+      "name": "AnsiCursor.UP",
+      "line": 37,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansi",
+      "name": "AnsiCursor.DOWN",
+      "line": 39,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansi",
+      "name": "AnsiCursor.FORWARD",
+      "line": 41,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansi",
+      "name": "AnsiCursor.BACK",
+      "line": 43,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansi",
+      "name": "AnsiCursor.POS",
+      "line": 45,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansi",
+      "name": "code_to_chars",
+      "line": 12,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansi",
+      "name": "set_title",
+      "line": 15,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansi",
+      "name": "clear_screen",
+      "line": 18,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansi",
+      "name": "clear_line",
+      "line": 21,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "StreamWrapper.__init__",
+      "line": 22,
+      "loc": 5,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "StreamWrapper.__getattr__",
+      "line": 28,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "StreamWrapper.__enter__",
+      "line": 31,
+      "loc": 5,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "StreamWrapper.__exit__",
+      "line": 37,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "StreamWrapper.__setstate__",
+      "line": 40,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "StreamWrapper.__getstate__",
+      "line": 43,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "StreamWrapper.write",
+      "line": 46,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "StreamWrapper.isatty",
+      "line": 49,
+      "loc": 11,
+      "complexity": 6
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "StreamWrapper.closed",
+      "line": 62,
+      "loc": 8,
+      "complexity": 2
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "AnsiToWin32.__init__",
+      "line": 81,
+      "loc": 39,
+      "complexity": 10
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "AnsiToWin32.should_wrap",
+      "line": 121,
+      "loc": 9,
+      "complexity": 3
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "AnsiToWin32.get_win32_calls",
+      "line": 131,
+      "loc": 43,
+      "complexity": 3
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "AnsiToWin32.write",
+      "line": 175,
+      "loc": 8,
+      "complexity": 4
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "AnsiToWin32.reset_all",
+      "line": 185,
+      "loc": 5,
+      "complexity": 4
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "AnsiToWin32.write_and_convert",
+      "line": 192,
+      "loc": 14,
+      "complexity": 2
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "AnsiToWin32.write_plain_text",
+      "line": 208,
+      "loc": 4,
+      "complexity": 2
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "AnsiToWin32.convert_ansi",
+      "line": 214,
+      "loc": 4,
+      "complexity": 2
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "AnsiToWin32.extract_params",
+      "line": 220,
+      "loc": 16,
+      "complexity": 10
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "AnsiToWin32.call_win32",
+      "line": 238,
+      "loc": 20,
+      "complexity": 8
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "AnsiToWin32.convert_osc",
+      "line": 260,
+      "loc": 14,
+      "complexity": 5
+    },
+    {
+      "module": "colorama.ansitowin32",
+      "name": "AnsiToWin32.flush",
+      "line": 276,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.initialise",
+      "name": "_wipe_internal_state_for_tests",
+      "line": 9,
+      "loc": 17,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.initialise",
+      "name": "reset_all",
+      "line": 28,
+      "loc": 3,
+      "complexity": 2
+    },
+    {
+      "module": "colorama.initialise",
+      "name": "init",
+      "line": 33,
+      "loc": 26,
+      "complexity": 6
+    },
+    {
+      "module": "colorama.initialise",
+      "name": "deinit",
+      "line": 61,
+      "loc": 5,
+      "complexity": 3
+    },
+    {
+      "module": "colorama.initialise",
+      "name": "just_fix_windows_console",
+      "line": 68,
+      "loc": 22,
+      "complexity": 7
+    },
+    {
+      "module": "colorama.initialise",
+      "name": "colorama_text",
+      "line": 92,
+      "loc": 6,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.initialise",
+      "name": "reinit",
+      "line": 100,
+      "loc": 5,
+      "complexity": 3
+    },
+    {
+      "module": "colorama.initialise",
+      "name": "wrap_stream",
+      "line": 107,
+      "loc": 7,
+      "complexity": 3
+    },
+    {
+      "module": "colorama.tests.ansi_test",
+      "name": "AnsiTest.setUp",
+      "line": 14,
+      "loc": 5,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansi_test",
+      "name": "AnsiTest.tearDown",
+      "line": 20,
+      "loc": 3,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansi_test",
+      "name": "AnsiTest.testForeAttributes",
+      "line": 25,
+      "loc": 20,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansi_test",
+      "name": "AnsiTest.testBackAttributes",
+      "line": 47,
+      "loc": 20,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansi_test",
+      "name": "AnsiTest.testStyleAttributes",
+      "line": 69,
+      "loc": 4,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "StreamWrapperTest.testIsAProxy",
+      "line": 14,
+      "loc": 4,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "StreamWrapperTest.testDelegatesWrite",
+      "line": 19,
+      "loc": 6,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "StreamWrapperTest.testDelegatesContext",
+      "line": 26,
+      "loc": 6,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "StreamWrapperTest.testProxyNoContextManager",
+      "line": 33,
+      "loc": 7,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "StreamWrapperTest.test_closed_shouldnt_raise_on_closed_stream",
+      "line": 41,
+      "loc": 5,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "StreamWrapperTest.test_closed_shouldnt_raise_on_detached_stream",
+      "line": 47,
+      "loc": 5,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.testInit",
+      "line": 55,
+      "loc": 6,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.testStripIsTrueOnWindows",
+      "line": 64,
+      "loc": 5,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.testStripIsFalseOffWindows",
+      "line": 70,
+      "loc": 5,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.testWriteStripsAnsi",
+      "line": 76,
+      "loc": 11,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.testWriteDoesNotStripAnsi",
+      "line": 88,
+      "loc": 12,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.assert_autoresets",
+      "line": 101,
+      "loc": 10,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.testWriteAutoresets",
+      "line": 112,
+      "loc": 5,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.testWriteAndConvertWritesPlainText",
+      "line": 118,
+      "loc": 4,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.testWriteAndConvertStripsAllValidAnsi",
+      "line": 123,
+      "loc": 25,
+      "complexity": 3
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.testWriteAndConvertSkipsEmptySnippets",
+      "line": 149,
+      "loc": 5,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.testWriteAndConvertCallsWin32WithParamsAndCommand",
+      "line": 155,
+      "loc": 16,
+      "complexity": 2
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.test_reset_all_shouldnt_raise_on_closed_orig_stdout",
+      "line": 172,
+      "loc": 6,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.test_wrap_shouldnt_raise_on_closed_orig_stdout",
+      "line": 179,
+      "loc": 9,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.test_wrap_shouldnt_raise_on_missing_closed_attr",
+      "line": 189,
+      "loc": 7,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.testExtractParams",
+      "line": 197,
+      "loc": 13,
+      "complexity": 2
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.testCallWin32UsesLookup",
+      "line": 211,
+      "loc": 12,
+      "complexity": 2
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.test_osc_codes",
+      "line": 224,
+      "loc": 15,
+      "complexity": 2
+    },
+    {
+      "module": "colorama.tests.ansitowin32_test",
+      "name": "AnsiToWin32Test.test_native_windows_ansi",
+      "line": 240,
+      "loc": 43,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "InitTest.setUp",
+      "line": 17,
+      "loc": 3,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "InitTest.tearDown",
+      "line": 21,
+      "loc": 4,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "InitTest.assertWrapped",
+      "line": 26,
+      "loc": 7,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "InitTest.assertNotWrapped",
+      "line": 34,
+      "loc": 3,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "InitTest.testInitWrapsOnWindows",
+      "line": 41,
+      "loc": 4,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "InitTest.testInitDoesntWrapOnEmulatedWindows",
+      "line": 48,
+      "loc": 4,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "InitTest.testInitDoesntWrapOnNonWindows",
+      "line": 53,
+      "loc": 4,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "InitTest.testInitDoesntWrapIfNone",
+      "line": 58,
+      "loc": 7,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "InitTest.testInitAutoresetOnWrapsOnAllPlatforms",
+      "line": 66,
+      "loc": 4,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "InitTest.testInitWrapOffDoesntWrapOnWindows",
+      "line": 71,
+      "loc": 4,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "InitTest.testInitWrapOffIncompatibleWithAutoresetOn",
+      "line": 76,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "InitTest.testAutoResetPassedOn",
+      "line": 81,
+      "loc": 6,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "InitTest.testAutoResetChangeable",
+      "line": 89,
+      "loc": 15,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "InitTest.testAtexitRegisteredOnlyOnce",
+      "line": 107,
+      "loc": 6,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "JustFixWindowsConsoleTest._reset",
+      "line": 116,
+      "loc": 4,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "JustFixWindowsConsoleTest.tearDown",
+      "line": 121,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.initialise_test",
+      "name": "JustFixWindowsConsoleTest.testJustFixWindowsConsole",
+      "line": 125,
+      "loc": 57,
+      "complexity": 4
+    },
+    {
+      "module": "colorama.tests.isatty_test",
+      "name": "IsattyTest.test_TTY",
+      "line": 14,
+      "loc": 5,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.isatty_test",
+      "name": "IsattyTest.test_nonTTY",
+      "line": 20,
+      "loc": 5,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.isatty_test",
+      "name": "IsattyTest.test_withPycharm",
+      "line": 26,
+      "loc": 4,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.isatty_test",
+      "name": "IsattyTest.test_withPycharmTTYOverride",
+      "line": 31,
+      "loc": 4,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.isatty_test",
+      "name": "IsattyTest.test_withPycharmNonTTYOverride",
+      "line": 36,
+      "loc": 4,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.isatty_test",
+      "name": "IsattyTest.test_withPycharmNoneOverride",
+      "line": 41,
+      "loc": 6,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.isatty_test",
+      "name": "IsattyTest.test_withPycharmStreamWrapped",
+      "line": 48,
+      "loc": 6,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.isatty_test",
+      "name": "is_a_tty",
+      "line": 9,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.utils",
+      "name": "StreamTTY.isatty",
+      "line": 9,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.utils",
+      "name": "StreamNonTTY.isatty",
+      "line": 13,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.utils",
+      "name": "osname",
+      "line": 17,
+      "loc": 5,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.utils",
+      "name": "replace_by",
+      "line": 24,
+      "loc": 8,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.utils",
+      "name": "replace_original_by",
+      "line": 34,
+      "loc": 8,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.utils",
+      "name": "pycharm",
+      "line": 44,
+      "loc": 6,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.winterm_test",
+      "name": "WinTermTest.testInit",
+      "line": 12,
+      "loc": 8,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.winterm_test",
+      "name": "WinTermTest.testGetAttrs",
+      "line": 22,
+      "loc": 20,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.winterm_test",
+      "name": "WinTermTest.testResetAll",
+      "line": 44,
+      "loc": 17,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.winterm_test",
+      "name": "WinTermTest.testFore",
+      "line": 63,
+      "loc": 9,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.winterm_test",
+      "name": "WinTermTest.testBack",
+      "line": 74,
+      "loc": 9,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.winterm_test",
+      "name": "WinTermTest.testStyle",
+      "line": 85,
+      "loc": 9,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.winterm_test",
+      "name": "WinTermTest.testSetConsole",
+      "line": 96,
+      "loc": 13,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.tests.winterm_test",
+      "name": "WinTermTest.testSetConsoleOnStderr",
+      "line": 111,
+      "loc": 13,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.winterm",
+      "name": "WinTerm.__init__",
+      "line": 30,
+      "loc": 11,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.winterm",
+      "name": "WinTerm.get_attrs",
+      "line": 42,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.winterm",
+      "name": "WinTerm.set_attrs",
+      "line": 45,
+      "loc": 4,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.winterm",
+      "name": "WinTerm.reset_all",
+      "line": 50,
+      "loc": 4,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.winterm",
+      "name": "WinTerm.fore",
+      "line": 55,
+      "loc": 10,
+      "complexity": 3
+    },
+    {
+      "module": "colorama.winterm",
+      "name": "WinTerm.back",
+      "line": 66,
+      "loc": 10,
+      "complexity": 3
+    },
+    {
+      "module": "colorama.winterm",
+      "name": "WinTerm.style",
+      "line": 77,
+      "loc": 5,
+      "complexity": 2
+    },
+    {
+      "module": "colorama.winterm",
+      "name": "WinTerm.set_console",
+      "line": 83,
+      "loc": 7,
+      "complexity": 3
+    },
+    {
+      "module": "colorama.winterm",
+      "name": "WinTerm.get_position",
+      "line": 91,
+      "loc": 7,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.winterm",
+      "name": "WinTerm.set_cursor_position",
+      "line": 99,
+      "loc": 9,
+      "complexity": 3
+    },
+    {
+      "module": "colorama.winterm",
+      "name": "WinTerm.cursor_adjust",
+      "line": 109,
+      "loc": 7,
+      "complexity": 2
+    },
+    {
+      "module": "colorama.winterm",
+      "name": "WinTerm.erase_screen",
+      "line": 117,
+      "loc": 31,
+      "complexity": 6
+    },
+    {
+      "module": "colorama.winterm",
+      "name": "WinTerm.erase_line",
+      "line": 149,
+      "loc": 24,
+      "complexity": 5
+    },
+    {
+      "module": "colorama.winterm",
+      "name": "WinTerm.set_title",
+      "line": 174,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "colorama.winterm",
+      "name": "enable_vt_processing",
+      "line": 178,
+      "loc": 18,
+      "complexity": 5
+    },
+    {
+      "module": "demos.demo06",
+      "name": "main",
+      "line": 25,
+      "loc": 14,
+      "complexity": 3
+    },
+    {
+      "module": "demos.demo07",
+      "name": "main",
+      "line": 11,
+      "loc": 12,
+      "complexity": 1
+    },
+    {
+      "module": "demos.demo08",
+      "name": "main",
+      "line": 5,
+      "loc": 7,
+      "complexity": 1
+    },
+    {
+      "module": "demos.demo09",
+      "name": "format",
+      "line": 8,
+      "loc": 2,
+      "complexity": 1
+    },
+    {
+      "module": "demos.demo09",
+      "name": "find",
+      "line": 11,
+      "loc": 2,
+      "complexity": 1
+    }
+  ]
+}

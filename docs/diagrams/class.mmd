@@ -1,0 +1,98 @@
+classDiagram
+  direction LR
+  class ParserFactory {
+    +register(language, parser_class)$
+    +create(language) CodeParser$
+  }
+  class CodeParser {
+    <<abstract>>
+    +parse_file(path, root)*
+    +parse_project(root) ProjectModel
+  }
+  class PythonParser
+  class ProjectModel {
+    +modules
+    +skipped_files
+    +accept(visitor)
+  }
+  class ModuleInfo {
+    +name
+    +imports
+    +accept(visitor)
+  }
+  class ClassInfo {
+    +name
+    +bases
+    +attributes
+    +accept(visitor)
+  }
+  class MethodInfo {
+    +name
+    +complexity
+    +loc
+    +accept(visitor)
+  }
+  class ModelVisitor {
+    <<abstract>>
+    +visit_module(m)
+    +visit_class(c)
+    +visit_method(m)
+  }
+  class MetricsCollector
+  class ClassDiagramBuilder
+  class SmellDetector {
+    +rules
+    +detect(project) list
+  }
+  class SmellRule {
+    <<abstract>>
+    +check(project, config)*
+  }
+  class LongMethodRule
+  class GodClassRule
+  class HighCouplingRule
+  class DuplicateCodeRule
+  class RefactorCommand {
+    <<abstract>>
+    +execute()
+    +undo()
+  }
+  class RenameCommand
+  class ExtractMethodCommand
+  class Refactorer {
+    +apply(command)
+    +undo()
+  }
+  class CommandHistory
+  class RepoManager {
+    +clone(url) Path
+    +pull(path)
+    +list_branches(path)
+  }
+  class DiagramGenerator {
+    +class_diagram(writer)
+    +package_diagram(writer)
+  }
+  class PlantUMLWriter
+  class MermaidWriter
+  ParserFactory ..> CodeParser : creates
+  CodeParser <|-- PythonParser
+  CodeParser ..> ProjectModel : builds
+  ProjectModel *-- ModuleInfo
+  ModuleInfo *-- ClassInfo
+  ModuleInfo *-- MethodInfo
+  ClassInfo *-- MethodInfo
+  ModelVisitor <|-- MetricsCollector
+  ModelVisitor <|-- ClassDiagramBuilder
+  SmellDetector o-- SmellRule
+  SmellRule <|-- LongMethodRule
+  SmellRule <|-- GodClassRule
+  SmellRule <|-- HighCouplingRule
+  SmellRule <|-- DuplicateCodeRule
+  RefactorCommand <|-- RenameCommand
+  RefactorCommand <|-- ExtractMethodCommand
+  Refactorer --> CommandHistory
+  Refactorer ..> RefactorCommand : executes
+  DiagramGenerator --> ClassDiagramBuilder
+  DiagramGenerator ..> PlantUMLWriter
+  DiagramGenerator ..> MermaidWriter

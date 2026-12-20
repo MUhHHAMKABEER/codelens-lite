@@ -1,0 +1,6 @@
+************* Module codelens.refactor.extract_method
+codelens\refactor\extract_method.py:105:4: R0914: Too many local variables (23/15) (too-many-locals)
+
+------------------------------------------------------------------
+Your code has been rated at 9.99/10 (previous run: 9.99/10, +0.00)
+

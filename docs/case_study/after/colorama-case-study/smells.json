@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "Long Method",
+    "location": "colorama/tests/ansitowin32_test.py:240 AnsiToWin32Test.test_native_windows_ansi",
+    "message": "43 lines (limit 30)",
+    "value": 43,
+    "threshold": 30
+  },
+  {
+    "kind": "Long Method",
+    "location": "colorama/tests/initialise_test.py:125 JustFixWindowsConsoleTest.testJustFixWindowsConsole",
+    "message": "57 lines (limit 30)",
+    "value": 57,
+    "threshold": 30
+  },
+  {
+    "kind": "God Class",
+    "location": "colorama/tests/ansitowin32_test.py:53 AnsiToWin32Test",
+    "message": "18 methods (limit 15)",
+    "value": 18,
+    "threshold": 15
+  },
+  {
+    "kind": "Duplicate Code",
+    "location": "colorama/tests/winterm_test.py:97",
+    "message": "5 lines duplicated at colorama/tests/winterm_test.py:112",
+    "value": 5,
+    "threshold": 5
+  }
+]

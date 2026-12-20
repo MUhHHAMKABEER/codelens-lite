@@ -1,0 +1,28 @@
+flowchart LR
+  dev(["👤 Developer / Student"])
+  gh(["🌐 GitHub"])
+  subgraph sys["CodeLens Lite"]
+    uc1(("Analyze repository"))
+    uc2(("Clone / pull repository"))
+    uc3(("List branches"))
+    uc4(("Generate UML diagrams"))
+    uc5(("Detect code smells"))
+    uc6(("Compute metrics"))
+    uc7(("Apply refactoring<br/>(Rename / Extract Method)"))
+    uc8(("Undo refactoring"))
+    uc9(("View report"))
+    uc10(("Configure thresholds"))
+  end
+  dev --- uc1
+  dev --- uc3
+  dev --- uc7
+  dev --- uc8
+  dev --- uc9
+  dev --- uc10
+  uc1 -. include .-> uc2
+  uc1 -. include .-> uc4
+  uc1 -. include .-> uc5
+  uc1 -. include .-> uc6
+  uc7 -. include .-> uc6
+  uc2 --- gh
+  uc3 --- gh

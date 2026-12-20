@@ -1,0 +1,96 @@
+@startuml
+skinparam packageStyle folder
+package "(root)" {
+  [codelens] as codelens
+  [tests] as tests
+}
+package "codelens" {
+  [__main__] as codelens___main__
+  [analyzer] as codelens_analyzer
+  [cli] as codelens_cli
+  [git_ops] as codelens_git_ops
+  [parser] as codelens_parser
+  [refactor] as codelens_refactor
+  [report] as codelens_report
+  [uml] as codelens_uml
+}
+package "codelens.analyzer" {
+  [metrics] as codelens_analyzer_metrics
+  [rules] as codelens_analyzer_rules
+  [smell_detector] as codelens_analyzer_smell_detector
+}
+package "codelens.cli" {
+  [main] as codelens_cli_main
+}
+package "codelens.git_ops" {
+  [repo_manager] as codelens_git_ops_repo_manager
+}
+package "codelens.parser" {
+  [base] as codelens_parser_base
+  [models] as codelens_parser_models
+  [parser_factory] as codelens_parser_parser_factory
+  [python_parser] as codelens_parser_python_parser
+}
+package "codelens.refactor" {
+  [command] as codelens_refactor_command
+  [extract_method] as codelens_refactor_extract_method
+  [refactorer] as codelens_refactor_refactorer
+  [rename] as codelens_refactor_rename
+}
+package "codelens.report" {
+  [summary] as codelens_report_summary
+}
+package "codelens.uml" {
+  [diagram_generator] as codelens_uml_diagram_generator
+  [plantuml_writer] as codelens_uml_plantuml_writer
+}
+package "tests" {
+  [conftest] as tests_conftest
+  [test_analyzer] as tests_test_analyzer
+  [test_git_uml_report_cli] as tests_test_git_uml_report_cli
+  [test_parser] as tests_test_parser
+  [test_refactor] as tests_test_refactor
+}
+codelens___main__ ..> codelens_cli_main : imports
+codelens_analyzer_metrics ..> codelens_parser_models : imports
+codelens_analyzer_smell_detector ..> codelens_analyzer_rules : imports
+codelens_cli_main ..> codelens_analyzer_metrics : imports
+codelens_cli_main ..> codelens_analyzer_smell_detector : imports
+codelens_cli_main ..> codelens_git_ops_repo_manager : imports
+codelens_cli_main ..> codelens_parser_parser_factory : imports
+codelens_cli_main ..> codelens_refactor_command : imports
+codelens_cli_main ..> codelens_refactor_extract_method : imports
+codelens_cli_main ..> codelens_refactor_refactorer : imports
+codelens_cli_main ..> codelens_refactor_rename : imports
+codelens_cli_main ..> codelens_report_summary : imports
+codelens_cli_main ..> codelens_uml_diagram_generator : imports
+codelens_cli_main ..> codelens_uml_plantuml_writer : imports
+codelens_parser_base ..> codelens_parser_models : imports
+codelens_parser_parser_factory ..> codelens_parser_python_parser : imports
+codelens_parser_python_parser ..> codelens_parser_base : imports
+codelens_parser_python_parser ..> codelens_parser_models : imports
+codelens_refactor_extract_method ..> codelens_refactor_command : imports
+codelens_refactor_refactorer ..> codelens_analyzer_metrics : imports
+codelens_refactor_refactorer ..> codelens_analyzer_smell_detector : imports
+codelens_refactor_refactorer ..> codelens_parser_parser_factory : imports
+codelens_refactor_refactorer ..> codelens_refactor_command : imports
+codelens_refactor_rename ..> codelens_parser_base : imports
+codelens_refactor_rename ..> codelens_refactor_command : imports
+codelens_uml_diagram_generator ..> codelens_parser_models : imports
+tests_conftest ..> codelens_parser_parser_factory : imports
+tests_test_analyzer ..> codelens_analyzer_metrics : imports
+tests_test_analyzer ..> codelens_analyzer_rules : imports
+tests_test_analyzer ..> codelens_analyzer_smell_detector : imports
+tests_test_analyzer ..> codelens_parser_parser_factory : imports
+tests_test_git_uml_report_cli ..> codelens_cli_main : imports
+tests_test_git_uml_report_cli ..> codelens_git_ops_repo_manager : imports
+tests_test_git_uml_report_cli ..> codelens_uml_diagram_generator : imports
+tests_test_git_uml_report_cli ..> codelens_uml_plantuml_writer : imports
+tests_test_parser ..> codelens_parser_models : imports
+tests_test_parser ..> codelens_parser_parser_factory : imports
+tests_test_parser ..> codelens_parser_python_parser : imports
+tests_test_refactor ..> codelens_refactor_command : imports
+tests_test_refactor ..> codelens_refactor_extract_method : imports
+tests_test_refactor ..> codelens_refactor_refactorer : imports
+tests_test_refactor ..> codelens_refactor_rename : imports
+@enduml

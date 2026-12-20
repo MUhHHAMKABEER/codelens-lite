@@ -1,0 +1,70 @@
+@startuml
+skinparam packageStyle folder
+package "(root)" {
+  [colorama] as colorama
+}
+package "colorama" {
+  [ansi] as colorama_ansi
+  [ansitowin32] as colorama_ansitowin32
+  [initialise] as colorama_initialise
+  [tests] as colorama_tests
+  [win32] as colorama_win32
+  [winterm] as colorama_winterm
+}
+package "colorama.tests" {
+  [ansi_test] as colorama_tests_ansi_test
+  [ansitowin32_test] as colorama_tests_ansitowin32_test
+  [initialise_test] as colorama_tests_initialise_test
+  [isatty_test] as colorama_tests_isatty_test
+  [utils] as colorama_tests_utils
+  [winterm_test] as colorama_tests_winterm_test
+}
+package "demos" {
+  [demo01] as demos_demo01
+  [demo02] as demos_demo02
+  [demo03] as demos_demo03
+  [demo04] as demos_demo04
+  [demo05] as demos_demo05
+  [demo06] as demos_demo06
+  [demo07] as demos_demo07
+  [demo08] as demos_demo08
+  [demo09] as demos_demo09
+  [fixpath] as demos_fixpath
+}
+colorama ..> colorama_ansi : imports
+colorama ..> colorama_ansitowin32 : imports
+colorama ..> colorama_initialise : imports
+colorama_ansitowin32 ..> colorama_ansi : imports
+colorama_ansitowin32 ..> colorama_win32 : imports
+colorama_ansitowin32 ..> colorama_winterm : imports
+colorama_initialise ..> colorama_ansitowin32 : imports
+colorama_tests_ansi_test ..> colorama_ansi : imports
+colorama_tests_ansi_test ..> colorama_ansitowin32 : imports
+colorama_tests_ansitowin32_test ..> colorama_ansitowin32 : imports
+colorama_tests_ansitowin32_test ..> colorama_tests_utils : imports
+colorama_tests_ansitowin32_test ..> colorama_win32 : imports
+colorama_tests_initialise_test ..> colorama_ansitowin32 : imports
+colorama_tests_initialise_test ..> colorama_initialise : imports
+colorama_tests_initialise_test ..> colorama_tests_utils : imports
+colorama_tests_isatty_test ..> colorama_ansitowin32 : imports
+colorama_tests_isatty_test ..> colorama_tests_utils : imports
+colorama_tests_winterm_test ..> colorama_winterm : imports
+colorama_winterm ..> colorama_win32 : imports
+demos_demo01 ..> colorama : imports
+demos_demo01 ..> demos_fixpath : imports
+demos_demo02 ..> colorama : imports
+demos_demo02 ..> demos_fixpath : imports
+demos_demo03 ..> colorama : imports
+demos_demo03 ..> demos_fixpath : imports
+demos_demo04 ..> colorama : imports
+demos_demo04 ..> demos_fixpath : imports
+demos_demo05 ..> colorama : imports
+demos_demo05 ..> demos_fixpath : imports
+demos_demo06 ..> colorama : imports
+demos_demo06 ..> demos_fixpath : imports
+demos_demo07 ..> colorama : imports
+demos_demo07 ..> demos_fixpath : imports
+demos_demo08 ..> colorama : imports
+demos_demo08 ..> demos_fixpath : imports
+demos_demo09 ..> colorama : imports
+@enduml
