@@ -1,0 +1,9 @@
+workspace/
+codelens_output/
+__pycache__/
+*.egg-info/
+.coverage
+htmlcov/
+.pytest_cache/
+.codelens/
+.venv/
